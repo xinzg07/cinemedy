@@ -1,110 +1,50 @@
-# This file should ensure the existence of records required to run the application in every environment (production,
-# development, test). The code here should be idempotent so that it can be executed at any point in every environment.
-# The data can then be loaded with the bin/rails db:seed command (or created alongside the database with db:setup).
-#
-# Example:
-#
-#   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
-#     MovieGenre.find_or_create_by!(name: genre_name)
-#   end
 tag_groups = {
+  "mood" => {
+    "癒やし" => "ちょっと頑張りすぎている気がする",
+    "ぬくもり" => "誰かと話したい、誰かに会いたい",
+    "リフレッシュ" => "なんとなく同じ毎日の繰り返し",
+    "没入" => "何か新ことを始めたい",
+    "エンターテインメント" => "特に変わったことがない、穏やかな毎日"
+  },
 
-  "mood" => [
+  "experience" => {
+    "コメディ" => "思い切り笑える時間",
+    "感動" => "思い切り泣ける時間",
+    "スリル" => "胸が高鳴るような刺激",
+    "心温まる" => "誰かの優しさに触れること",
+    "思索" => "今まで知らなかった世界との出会い"
+  },
 
-    "癒やし",
+  "story" => {
+    "人間ドラマ" => "たとえ苦難があろうとも、人と人との中で生きる喜びを味わいたい",
+    "恋愛・友情" => "誰かと恋に落ちたり、得難い友情を交わしたりしたい",
+    "ミステリー" => "謎を解き明かしたり、秘密を追いかけたりする人生",
+    "歴史・社会" => "どこかここではない場所、時代を生きる",
+    "ファンタジー・SF" => "不思議な、想像するだけでワクワクする世界を見たい"
+  },
 
-    "ぬくもり",
+  "atmosphere" => {
+    "明るい" => "思わず吹き出してしまうような瞬間",
+    "穏やか" => "言葉にできない思いが通じ合う瞬間",
+    "切ない" => "思いもよらない真実が明らかになり、涙する瞬間",
+    "シリアス" => "何かを懸けて必死に生きる人",
+    "メルヘン" => "美しい景色や音楽に心を奪われる"
+  },
 
-    "リフレッシュ",
-
-    "没入",
-
-    "エンターテインメント"
-
-  ],
-
- 
-
-  "experience" => [
-
-    "コメディ",
-
-    "感動",
-
-    "スリル",
-
-    "心温まる",
-
-    "思索"
-
-  ],
-
- 
-
-  "story" => [
-
-    "人間ドラマ",
-
-    "恋愛・友情",
-
-    "ミステリー",
-
-    "歴史・社会",
-
-    "ファンタジー・SF"
-
-  ],
-
- 
-
-  "atmosphere" => [
-
-    "明るい",
-
-    "穏やか",
-
-    "切ない",
-
-    "シリアス",
-
-    "メルヘン"
-
-  ],
-
- 
-
-  "feeling" => [
-
-    "前向き",
-
-    "満足感",
-
-    "余韻",
-
-    "発見",
-
-    "高揚感"
-
-  ]
-
+  "feeling" => {
+    "前向き" => "明日も頑張ろうと思いたい",
+    "満足感" => "心が満たされて、誰かに優しくしたくなるような暖かさ",
+    "余韻" => "しばらく余韻に浸りたい",
+    "発見" => "今までとは違うものの見方、新しい考え方に出会いたい",
+    "高揚感" => "何もかも忘れて、楽しい気分のままでいたい"
+  }
 }
 
- 
-
-tag_groups.each do |category, names|
-
-  names.each do |name|
-
+tag_groups.each do |category, tags|
+  tags.each do |name, question_label|
     tag = Tag.find_or_initialize_by(name: name)
-
     tag.category = category
-
+    tag.question_label = question_label
     tag.save!
-
   end
-
 end
-
-
-
-

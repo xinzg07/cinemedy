@@ -1,0 +1,29 @@
+<div class="tag-management">
+
+  <h1>タグを編集する</h1>
+
+  <%= form_for @tag do |f| %>
+
+    <% if @tag.errors.any? %>
+      <% @tag.errors.full_messages.each do |message| %>
+        <p><%= message %></p>
+      <% end %>
+    <% end %>
+
+    <div class="tag-form-group">
+      <%= f.label :name, "タグ名" %>
+      <%= f.text_field :name %>
+    </div>
+
+    <div class="tag-form-group">
+      <%= f.label :question_label, "診断画面で表示する文章" %>
+      <%= f.text_area :question_label %>
+    </div>
+
+    <%= f.submit "変更を保存する", class: "tag-add-button" %>
+
+  <% end %>
+
+  <%= link_to "タグ管理に戻る", tags_path %>
+
+</div>

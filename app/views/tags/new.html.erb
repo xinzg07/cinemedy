@@ -1,0 +1,37 @@
+<h1>新しいタグを追加する</h1>
+
+<%= form_for @tag do |f| %>
+
+  <% if @tag.errors.any? %>
+    <% @tag.errors.full_messages.each do |message| %>
+      <p><%= message %></p>
+    <% end %>
+  <% end %>
+
+  <div>
+    <%= f.label :name, "タグ名" %>
+    <%= f.text_field :name %>
+  </div>
+
+  <div>
+    <%= f.label :category, "分類" %>
+
+    <%= f.select :category, [
+      ["今の気分", "mood"],
+      ["鑑賞体験", "experience"],
+      ["物語", "story"],
+      ["作品の雰囲気", "atmosphere"],
+      ["鑑賞後の感情", "feeling"]
+    ], include_blank: "分類を選択してください" %>
+  </div>
+
+  <div>
+    <%= f.label :question_label, "診断画面で表示する文章" %>
+    <%= f.text_area :question_label %>
+  </div>
+
+  <%= f.submit "タグを追加する" %>
+
+<% end %>
+
+<%= link_to "タグ一覧に戻る", tags_path %>

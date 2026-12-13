@@ -1,0 +1,62 @@
+<div class="tag-management">
+
+  <h1>タグ管理</h1>
+
+  <p><%= notice %></p>
+  <p class="tag-alert"><%= alert %></p>
+  
+  <p class="tag-management-subtitle">
+    CINEMEDY PHARMACY
+  </p>
+
+  <p><%= notice %></p>
+
+  <%= link_to "＋ 新しいタグを追加する",
+      new_tag_path, class: "tag-add-button" %>
+
+  <% categories = {
+    "mood" => "今の気分",
+    "experience" => "鑑賞体験",
+    "story" => "物語",
+    "atmosphere" => "作品の雰囲気",
+    "feeling" => "鑑賞後の感情"
+  } %>
+
+  <% categories.each do |category, label| %>
+
+    <section class="tag-management-group">
+
+      <h2><%= label %></h2>
+
+      <% @tags.where(category: category).each do |tag| %>
+
+
+<div class="tag-management-row">
+
+  <strong><%= tag.name %></strong>
+
+  <p><%= tag.question_label %></p>
+
+  <div class="tag-actions">
+
+    <%= link_to "編集", edit_tag_path(tag), class: "tag-edit-button" %>
+
+    <%= button_to "削除", tag_path(tag),
+        method: :delete,
+        form: { data: { turbo_confirm: "本当に削除しますか？" } },
+        class: "tag-delete-button" %>
+
+  </div>
+
+</div>
+
+
+      <% end %>
+
+    </section>
+
+  <% end %>
+
+  <%= link_to "映画一覧に戻る", tweets_path %>
+
+</div>

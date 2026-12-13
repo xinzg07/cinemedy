@@ -1267,3 +1267,166 @@
 /* ==================================================
           END OF DIAGNOSIS RESULT PAGE CSS
    ================================================== */
+
+/* タグ管理ページ */
+
+.tag-management {
+  max-width: 850px;
+  margin: 100px auto 50px;
+  padding: 30px;
+  color: var(--text);
+}
+
+.tag-management h1 {
+  text-align: center;
+  color: var(--deep-green);
+  letter-spacing: .15em;
+}
+
+.tag-management-subtitle {
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: .2em;
+}
+
+.tag-add-button {
+  display: block;
+  margin: 30px 0;
+  padding: 15px;
+  background: var(--deep-green);
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+}
+
+.tag-management-group {
+  margin-bottom: 25px;
+  padding: 20px;
+  border: 1px solid #B9C4BA;
+  background: #FFFEFA;
+}
+
+.tag-management-group h2 {
+  margin: 0 0 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #B9C4BA;
+  color: var(--deep-green);
+  font-size: 18px;
+}
+
+.tag-management-row {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 0;
+  border-bottom: 1px dotted #B9C4BA;
+  text-align: left;
+}
+
+.tag-management-row strong {
+  color: var(--deep-green);
+  overflow-wrap: anywhere;
+}
+
+.tag-management-row p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.tag-management-row:last-child {
+  border-bottom: none;
+}
+
+/* スマートフォン対応 */
+
+@media (max-width: 600px) {
+  .tag-management {
+    margin-top: 80px;
+    padding: 15px;
+  }
+
+  .tag-management-row {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+}
+
+
+/* タグ編集・削除ボタン */
+
+.tag-management-row {
+  grid-template-columns: 1fr 2fr auto;
+}
+
+.tag-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tag-actions form {
+  margin: 0;
+}
+
+.tag-edit-button,
+.tag-delete-button {
+  display: inline-block;
+  padding: 6px 12px;
+  border: 1px solid #B9C4BA;
+  background: transparent;
+  font-size: 12px;
+  text-decoration: none;
+  cursor: pointer;
+  font-family: inherit;
+  white-space: nowrap;
+}
+
+.tag-edit-button {
+  color: var(--deep-green);
+}
+
+.tag-delete-button {
+  color: #A65B5B;
+  border-color: #A65B5B;
+}
+
+.tag-alert {
+  color: #A65B5B;
+}
+
+/* タグ編集フォーム */
+
+.tag-form-group {
+  margin: 25px 0;
+  text-align: left;
+}
+
+.tag-form-group label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.tag-form-group input,
+.tag-form-group textarea {
+  width: 100%;
+  padding: 12px;
+  box-sizing: border-box;
+  border: 1px solid #B9C4BA;
+  background: #FFFEFA;
+  font-family: inherit;
+}
+
+.tag-form-group textarea {
+  min-height: 100px;
+}
+
+@media (max-width: 600px) {
+  .tag-management-row {
+    grid-template-columns: 1fr;
+  }
+
+  .tag-actions {
+    justify-content: flex-end;
+  }
+}

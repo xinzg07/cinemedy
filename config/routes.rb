@@ -8,7 +8,7 @@ Rails.application.routes.draw do
 
   resources :tweets
   resources :perfumes
-
+  resources :tags, except: [:show]
   root 'home#top'
 
 end

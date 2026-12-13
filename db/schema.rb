@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_11_30_130012) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_13_090801) do
   create_table "perfumes", force: :cascade do |t|
     t.string "question1"
     t.string "question2"
@@ -26,6 +26,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_11_30_130012) do
     t.string "category"
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+    t.string "question_label"
   end
 
   create_table "tweet_tags", force: :cascade do |t|
