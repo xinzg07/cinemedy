@@ -1,0 +1,1269 @@
+/*
+ * This is a manifest file that'll be compiled into application.css.
+ *
+ * With Propshaft, assets are served efficiently without preprocessing steps. You can still include
+ * application-wide styles in this file, but keep in mind that CSS precedence will follow the standard
+ * cascading order, meaning styles declared later in the document or manifest will override earlier ones,
+ * depending on specificity.
+ *
+ * Consider organizing styles into separate files for maintainability.
+ */
+
+
+@import url('https://fonts.googleapis.com/css2?family=Cedarville+Cursive&family=Noto+Sans+JP:wght@400;500;700&family=Open+Sans+Condensed:wght@300;400&display=swap');
+
+/* =================================
+   CINEMA PHARMACY
+   ================================= */
+
+/* カラーパレット・基本設定 */
+.cinema-site {
+  --green: #829987;
+  --deep-green: #5d7665;
+  --light-green: #e5ebe3;
+
+  --blue: #a9c5d3;
+  --deep-blue: #68899a;
+  --light-blue: #e8f0f3;
+
+  --beige: #e9dfca;
+  --light-beige: #f5f0e6;
+
+  --white: #fffefa;
+  --text: #4c554e;
+
+  min-height: 100vh;
+  background: var(--white);
+  color: var(--text);
+
+  font-family: 'Noto Sans JP', sans-serif;
+  font-size: 13px;
+  line-height: 1.8;
+  letter-spacing: 0.08em;
+  text-align: center;
+}
+
+.cinema-site *,
+.cinema-site *::before,
+.cinema-site *::after {
+  box-sizing: border-box;
+}
+
+.cinema-site h1,
+.cinema-site h2,
+.cinema-site h3,
+.cinema-site p,
+.cinema-site ul,
+.cinema-site dl {
+  margin-top: 0;
+}
+
+.cinema-site h1,
+.cinema-site h2,
+.cinema-site h3 {
+  font-weight: normal;
+}
+
+.cinema-site a {
+  color: inherit;
+  text-decoration: none;
+}
+
+
+/* ロゴ */
+.site-logo {
+  position: fixed;
+  z-index: 20;
+  top: 12px;
+  left: 22px;
+
+  margin: 0;
+  font-family: 'Cedarville Cursive', cursive;
+  font-size: clamp(36px, 5vw, 60px);
+  line-height: 1.3;
+  letter-spacing: 0;
+}
+
+.site-logo a {
+  color: var(--deep-green);
+}
+
+
+/* ナビゲーション */
+.site-nav {
+  position: fixed;
+  z-index: 20;
+  top: 30px;
+  right: 30px;
+  text-align: right;
+}
+
+.site-nav ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.site-nav ul li {
+  display: inline-block;
+  margin: 0 0.5em;
+}
+
+.site-nav ul li a {
+  font-family: 'Open Sans Condensed', sans-serif;
+  font-size: clamp(16px, 1.8vw, 23px);
+  color: var(--deep-green);
+  transition: color 0.3s;
+}
+
+.site-nav ul li a:hover {
+  color: var(--deep-blue);
+}
+
+.site-nav aside {
+  margin: 8px 10px 0;
+  font-family: 'Open Sans Condensed', sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  color: var(--deep-blue);
+}
+
+
+/* ハンバーガーボタン */
+.nav-toggle {
+  display: none;
+}
+
+
+/* メインレイアウト：全ページ共通 */
+.site-wrap {
+  display: grid;
+  grid-template-columns: 30% minmax(0, 70%);
+  min-height: 100vh;
+  padding: 0 15px;
+}
+
+/* 左側のビジュアル */
+.hero {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+    background-image:
+    linear-gradient(
+      rgba(169, 197, 211, 0.45),
+      rgba(169, 197, 211, 0.45)
+    ),
+    url("blue-paper.jpg");
+}
+
+/* 右側のコンテンツ */
+.info-section,
+.main-section {
+  grid-column: 2;
+  min-width: 0;
+}
+
+.hero-text {
+  font-family: 'Cedarville Cursive', cursive;
+  font-size: clamp(22px, 2.5vw, 34px);
+  line-height: 1.8;
+  color: var(--deep-green);
+}
+
+.hero-text p {
+  margin: 0;
+}
+
+.hero-subtitle {
+  margin-top: 20px;
+  font-family: 'Open Sans Condensed', sans-serif;
+  font-size: 13px;
+  color: var(--deep-blue);
+  letter-spacing: 0.12em;
+}
+
+.hero-credit {
+  position: absolute;
+  bottom: 25px;
+  left: 0;
+  width: 100%;
+
+  font-family: 'Open Sans Condensed', sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  color: var(--deep-green);
+}
+
+
+/* セクション共通 */
+.info-section,
+.main-section {
+  padding: 150px 2.5em 50px;
+  text-align: justify;
+  overflow-wrap: anywhere;
+}
+
+.info-section h2,
+.main-section h2 {
+  margin-bottom: 5px;
+  font-family: 'Cedarville Cursive', cursive;
+  font-size: 28px;
+  text-align: center;
+  color: var(--deep-green);
+}
+
+.section-caption {
+  margin-bottom: 45px;
+  font-size: 11px;
+  text-align: center;
+  color: var(--deep-blue);
+  letter-spacing: 0.2em;
+}
+
+
+/* Information */
+.info-item {
+  padding: 15px 0;
+  border-bottom: 1px solid var(--beige);
+}
+
+.info-item span {
+  color: var(--deep-blue);
+  font-family: 'Open Sans Condensed', sans-serif;
+  font-size: 14px;
+}
+
+.info-item p {
+  margin: 8px 0;
+}
+
+.info-description {
+  width: 90%;
+  margin: 50px auto 0;
+}
+
+.info-description h3,
+.main-section h3 {
+  display: inline-block;
+  margin-top: 25px;
+  margin-bottom: 12px;
+  padding-bottom: 3px;
+  border-bottom: 1px solid var(--deep-green);
+
+  font-family: 'Open Sans Condensed', sans-serif;
+  font-size: 17px;
+  color: var(--deep-green);
+}
+
+.info-description p {
+  line-height: 2.1;
+}
+
+.info-description dl {
+  margin-top: 25px;
+}
+
+.info-description dt {
+  margin-top: 18px;
+}
+
+.info-description dd {
+  margin: 8px 0 15px 1em;
+}
+
+
+/* マーカー */
+.cinema-site mark {
+  padding: 0.2em 0.5em;
+  background: var(--beige);
+  color: var(--text);
+}
+
+
+/* Main contents */
+.content-item {
+  margin: 15px 0 25px;
+}
+
+.content-item p {
+  margin-top: 8px;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.content-link {
+  display: inline-block;
+  padding: 0.3em 0.7em;
+  border: 1px solid var(--green);
+  color: var(--deep-green) !important;
+  transition: all 0.3s;
+}
+
+.content-link:hover {
+  background: var(--green);
+  color: var(--white) !important;
+}
+
+
+/* Notebook・気分リスト */
+.notebook-list,
+.mood-list {
+  padding: 0;
+  list-style: none;
+}
+
+.notebook-list li,
+.mood-list li {
+  margin: 8px 0;
+}
+
+.notebook-list a,
+.mood-list a {
+  color: var(--deep-blue);
+  border-bottom: 1px solid var(--blue);
+}
+
+.notebook-list a:hover,
+.mood-list a:hover {
+  color: var(--deep-green);
+  border-color: var(--green);
+}
+
+
+/* フッター */
+.site-footer {
+  padding: 30px 15px;
+  background: var(--light-beige);
+  color: var(--deep-green);
+
+  font-family: 'Open Sans Condensed', sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+}
+
+/* =================================
+   タブレット
+   ================================= */
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+
+  .site-wrap {
+    grid-template-columns: 35% minmax(0, 65%);
+  }
+
+  .hero {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+  }
+
+  .info-section,
+  .main-section {
+    grid-column: 2;
+    padding-left: 2em;
+    padding-right: 2em;
+  }
+}
+
+/* =================================
+   スマートフォン
+   ================================= */
+/* スマートフォン */
+@media screen and (max-width: 767px) {
+
+  .site-wrap {
+    display: block;
+    padding: 0 8px;
+  }
+
+.hero {
+  width: 100%;
+  height: 150px;
+  min-height: 150px;
+  padding: 45px 20px 20px;
+  position: relative;
+}
+
+  .hero-text {
+    font-size: 25px;
+    line-height: 1.5;
+  }
+
+  .hero-subtitle {
+    margin-top: 8px;
+    font-size: 11px;
+  }
+
+  .hero-credit {
+    bottom: 10px;
+    font-size: 9px;
+  }
+
+  .info-section,
+  .main-section {
+    width: 100%;
+    padding: 55px 8% 35px;
+  }
+}
+
+  /* ハンバーガーメニュー */
+  .nav-toggle {
+    display: block;
+    position: fixed;
+    top: 25px;
+    right: 25px;
+    z-index: 40;
+
+    width: 30px;
+    height: 25px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .nav-toggle span {
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: var(--deep-green);
+    transition: 0.3s;
+  }
+
+  .nav-toggle span:nth-child(1) {
+    top: 0;
+  }
+
+  .nav-toggle span:nth-child(2) {
+    top: 10px;
+  }
+
+  .nav-toggle span:nth-child(3) {
+    top: 20px;
+  }
+
+  .nav-toggle.is-active span:nth-child(1) {
+    top: 10px;
+    transform: rotate(45deg);
+    background: white;
+  }
+
+  .nav-toggle.is-active span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .nav-toggle.is-active span:nth-child(3) {
+    top: 10px;
+    transform: rotate(-45deg);
+    background: white;
+  }
+
+  /* スマホ用ナビ */
+  .site-nav {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 30;
+
+    width: 100%;
+    height: 100vh;
+    padding: 18vh 20px 30px;
+
+    background: rgba(93, 118, 101, 0.97);
+    text-align: center;
+    overflow-y: auto;
+  }
+
+  .site-nav.is-open {
+    display: block;
+  }
+
+  .site-nav ul li {
+    display: block;
+    margin: 22px 0;
+  }
+
+  .site-nav ul li a {
+    color: white;
+    font-size: 25px;
+  }
+
+  .site-nav aside {
+    margin-top: 35px;
+    color: var(--light-green);
+  }
+
+  /* ビジュアル */
+  .hero {
+    width: 100%;
+    min-height: 65vh;
+    padding: 120px 20px 70px;
+  }
+
+  .hero-text {
+    font-size: 28px;
+  }
+
+  /* セクション */
+  .info-section,
+  .main-section {
+    width: 100%;
+    padding: 80px 8% 35px;
+  }
+
+  .info-description {
+    width: 100%;
+  }
+
+  .site-footer {
+    padding: 25px 10px;
+  }
+
+
+/* 動きを控えたい端末への配慮 */
+@media (prefers-reduced-motion: reduce) {
+  .cinema-site *,
+  .cinema-site *::before,
+  .cinema-site *::after {
+    transition-duration: 0.01ms;
+  }
+}
+
+
+/* 日本語フォントをHina Minchoに統一 */
+.cinema-site,
+.cinema-site p,
+.cinema-site h1,
+.cinema-site h2,
+.cinema-site h3,
+.cinema-site li,
+.cinema-site a,
+.cinema-site span,
+.cinema-site dt,
+.cinema-site dd,
+.cinema-site button {
+  font-family: 'Hina Mincho', serif !important;
+}
+
+/* 英語ロゴだけCedarville Cursive */
+.cinema-site .site-logo,
+.cinema-site .site-logo a {
+  font-family: 'Cedarville Cursive', cursive !important;
+}
+
+/* その他の英字 */
+.cinema-site .site-nav ul li a,
+.cinema-site .site-nav aside,
+.cinema-site .hero-subtitle,
+.cinema-site .hero-credit,
+.cinema-site .info-section h2,
+.cinema-site .main-section h2,
+.cinema-site .info-description h3,
+.cinema-site .main-section h3,
+.cinema-site .site-footer {
+  font-family: 'Open Sans Condensed', sans-serif !important;
+}
+
+
+
+/* =================================
+   映画投稿フォーム
+   ================================= */
+
+/* フォーム全体 */
+.tweets-container {
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+
+/* 入力項目 */
+.tweets-container .field {
+  margin-bottom: 18px;
+}
+
+
+/* 入力項目のラベル */
+.tweets-container .field label {
+  display: block;
+  margin-bottom: 5px;
+  padding-left: 10px;
+
+  border-left: 2px solid var(--green);
+
+  color: var(--deep-green);
+  font-size: 15px;
+  letter-spacing: 0.12em;
+  line-height: 1.4;
+}
+
+
+/* テキスト入力欄・テキストエリア */
+.tweets-container input[type="text"],
+.tweets-container textarea {
+  width: 100%;
+  padding: 12px 15px;
+
+  border: 1px solid var(--green);
+  border-radius: 3px;
+
+  background-color: var(--light-beige);
+  color: var(--text);
+
+  font-family: inherit;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+
+  outline: none;
+  transition: all 0.3s;
+}
+
+/* 入力中 */
+.tweets-container input[type="text"]:focus,
+.tweets-container textarea:focus {
+  border-color: var(--deep-blue);
+  background-color: var(--white);
+  box-shadow: 0 0 5px rgba(104, 137, 154, 0.2);
+}
+
+/* テキストエリア */
+.tweets-container textarea {
+  min-height: 90px;
+  resize: vertical;
+  line-height: 1.8;
+}
+
+/* プレースホルダー */
+.tweets-container input::placeholder,
+.tweets-container textarea::placeholder {
+  color: #aaa;
+}
+
+/* 質問タイトル */
+.tweets-container h3 {
+  display: block;
+  margin-top: 35px;
+  margin-bottom: 18px;
+  padding-bottom: 8px;
+
+  border-bottom: 1px solid var(--beige);
+
+  color: var(--deep-green);
+  font-size: 16px;
+}
+
+/* チェックボックス */
+.tweets-container input[type="checkbox"] {
+  accent-color: var(--deep-green);
+  margin-right: 6px;
+  cursor: pointer;
+}
+
+/* チェックボックスのラベル */
+.tweets-container input[type="checkbox"] + label {
+  display: inline-block;
+  margin: 5px 12px 5px 0;
+  color: var(--text);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* チェック項目のまとまり */
+.tweets-container input[type="checkbox"]:checked + label {
+  color: var(--deep-green);
+  font-weight: bold;
+}
+
+
+/* 送信ボタン */
+.tweets-container input[type="submit"] {
+  display: block;
+  width: 50%;
+  margin: 25px auto 15px;
+  padding: 11px 15px;
+
+  border: 1px solid var(--deep-green);
+  border-radius: 3px;
+
+  background-color: var(--deep-green);
+  color: var(--white);
+
+  font-family: inherit;
+  font-size: 14px;
+  letter-spacing: 0.15em;
+
+  cursor: pointer;
+  transition: background-color 0.3s, border-color 0.3s;
+}
+
+/* ホバー時 */
+.tweets-container input[type="submit"]:hover {
+  background-color: var(--deep-blue);
+  border-color: var(--deep-blue);
+}
+
+
+/* 一覧に戻る */
+.tweets-container a {
+  display: block;
+  width: fit-content;
+  margin: 20px auto;
+
+  color: var(--deep-blue);
+  border-bottom: 1px solid var(--blue);
+
+  transition: all 0.3s;
+}
+
+.tweets-container a:hover {
+  color: var(--deep-green);
+  border-color: var(--deep-green);
+}
+
+/* エラーメッセージ */
+.tweets-container .error_messages {
+  margin-bottom: 25px;
+  padding: 15px;
+
+  border-left: 3px solid #b87979;
+  background-color: #f7eeee;
+  color: #965f5f;
+}
+
+
+/* チェックボックスを大きくする */
+.tweets-container input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  accent-color: var(--deep-green);
+  margin-right: 6px;
+  vertical-align: middle;
+  cursor: pointer;
+}
+
+/* ラベルの位置調整 */
+.tweets-container input[type="checkbox"] + label {
+  vertical-align: middle;
+  margin-right: 12px;
+  cursor: pointer;
+}
+
+
+/* =================================
+   チェックボックスのアニメーション
+   ================================= */
+
+/* チェックボックス */
+.tweets-container input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--deep-green);
+  cursor: pointer;
+  vertical-align: middle;
+
+  transition: transform 0.2s ease;
+}
+
+/* 押した瞬間 */
+.tweets-container input[type="checkbox"]:active {
+  transform: scale(0.85);
+}
+
+/* チェックしたとき */
+.tweets-container input[type="checkbox"]:checked {
+  animation: checkbox-pop 0.3s ease;
+}
+
+/* ポンッと弾む動き */
+@keyframes checkbox-pop {
+  0% {
+    transform: scale(1);
+  }
+  45% {
+    transform: scale(1.3);
+  }
+  75% {
+    transform: scale(0.9);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* ラベル */
+.tweets-container input[type="checkbox"] + label {
+  display: inline-block;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+/* 選択中のラベル */
+.tweets-container input[type="checkbox"]:checked + label {
+  color: var(--deep-green);
+  font-weight: bold;
+  transform: translateX(3px);
+}
+
+
+
+
+/* 問診票全体 */
+.questionnaire-paper {
+  max-width: 850px;
+  margin: 65px auto 40px;
+  padding: 45px 55px;
+  background: var(--white);
+  border: 1px solid #d5dcd5;
+  box-shadow: 2px 3px 12px rgba(76, 85, 78, 0.06);
+  color: var(--text);
+}
+
+/* 問診票ヘッダー */
+.questionnaire-header {
+  margin-bottom: 45px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #aab8ad;
+}
+
+.questionnaire-brand {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--deep-green);
+  font-family: 'Open Sans Condensed', sans-serif;
+  font-size: 12px;
+  letter-spacing: .15em;
+}
+
+.questionnaire-header h3 {
+  margin: 35px 0 5px;
+  text-align: center;
+  color: var(--deep-green);
+  font-size: 30px;
+  letter-spacing: .2em;
+}
+
+.questionnaire-subtitle {
+  text-align: center;
+  color: var(--deep-blue);
+  font-family: 'Open Sans Condensed', sans-serif;
+  font-size: 12px;
+  letter-spacing: .2em;
+}
+
+.questionnaire-info {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 35px;
+  padding-top: 10px;
+  border-top: 1px dotted #b9c4ba;
+  color: var(--text);
+  font-size: 12px;
+}
+
+/* 質問欄 */
+.perfume-container {
+  width: 100%;
+}
+
+.tag-group {
+  min-width: 0;
+  margin: 0 0 28px;
+  padding: 20px 25px;
+  border: 1px solid #b9c4ba;
+  background: #fffefa;
+}
+
+.tag-group legend {
+  padding: 0 10px;
+  color: var(--deep-green);
+  font-size: 18px;
+  letter-spacing: .06em;
+}
+
+.question-number {
+  display: inline-block;
+  margin-right: 10px;
+  padding: 3px 7px;
+  background: var(--light-green);
+  color: var(--deep-green);
+  font-family: 'Open Sans Condensed', sans-serif;
+  font-size: 13px;
+  letter-spacing: .08em;
+}
+
+/* 選択肢 */
+.question-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 13px 0;
+}
+
+.question-option input[type="radio"] {
+  flex-shrink: 0;
+  width: 17px;
+  height: 17px;
+  margin: 0;
+  accent-color: var(--deep-green);
+}
+
+.question-option label {
+  margin: 0;
+  color: var(--text);
+  cursor: pointer;
+  line-height: 1.7;
+}
+
+/* エラー表示 */
+.questionnaire-error {
+  margin-bottom: 25px;
+  padding: 12px 15px;
+  border-left: 3px solid var(--deep-blue);
+  background: var(--light-blue);
+  color: var(--text);
+}
+
+/* 送信部分 */
+.questionnaire-submit {
+  margin: 45px 0;
+  text-align: center;
+}
+
+.questionnaire-submit p {
+  margin-bottom: 20px;
+  color: var(--deep-green);
+  font-size: 15px;
+  letter-spacing: .08em;
+}
+
+.questionnaire-submit input[type="submit"] {
+  width: 55%;
+  padding: 13px 15px;
+  border: 1px solid var(--deep-green);
+  border-radius: 2px;
+  background: var(--deep-green);
+  color: var(--white);
+  font-family: inherit;
+  font-size: 14px;
+  letter-spacing: .15em;
+  cursor: pointer;
+  transition: background-color .3s, border-color .3s;
+}
+
+.questionnaire-submit input[type="submit"]:hover {
+  background: var(--deep-blue);
+  border-color: var(--deep-blue);
+}
+
+/* 問診票フッター */
+.questionnaire-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 15px;
+  border-top: 1px solid #b9c4ba;
+  color: var(--deep-green);
+  font-family: 'Open Sans Condensed', sans-serif;
+  font-size: 11px;
+  letter-spacing: .13em;
+}
+
+/* スマホ */
+@media (max-width: 767px) {
+  .questionnaire-paper {
+    margin: 35px auto 25px;
+    padding: 25px 18px;
+  }
+
+  .questionnaire-header {
+    margin-bottom: 30px;
+  }
+
+  .questionnaire-header h3 {
+    margin-top: 25px;
+    font-size: 25px;
+  }
+
+  .questionnaire-info {
+    font-size: 10px;
+  }
+
+  .tag-group {
+    padding: 16px 12px;
+    margin-bottom: 20px;
+  }
+
+  .tag-group legend {
+    font-size: 15px;
+  }
+
+  .question-option {
+    gap: 9px;
+    margin: 12px 0;
+  }
+
+  .question-option label {
+    font-size: 14px;
+  }
+
+  .questionnaire-submit input[type="submit"] {
+    width: 85%;
+  }
+
+  .questionnaire-footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+
+/* ==================================================
+   ==================================================
+
+          CINEMEDY PHARMACY
+          DIAGNOSIS RESULT PAGE
+          診断結果ページ専用 CSS
+
+   このCSSは、映画診断後に表示される
+   おすすめ映画・処方箋ページのデザインを設定する。
+
+   対象：prescription-result-page
+
+   ==================================================
+   ================================================== */
+
+
+/* --------------------------------------------------
+   01. ページ全体
+-------------------------------------------------- */
+
+.prescription-result-page {
+  max-width: 900px;
+  margin: 45px auto;
+  padding: 0 20px;
+}
+
+
+/* --------------------------------------------------
+   02. 診断結果のタイトル・説明
+-------------------------------------------------- */
+
+.result-message {
+  text-align: center;
+  padding: 15px 0 30px;
+}
+
+.result-eyebrow {
+  font-family: "Open Sans Condensed", sans-serif;
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: var(--deep-green);
+}
+
+.result-message h2,
+.no-result h2 {
+  font-family: "Hina Mincho", serif;
+  font-size: 23px;
+  font-weight: normal;
+  letter-spacing: 2px;
+}
+
+.result-message > p:last-child {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+
+/* --------------------------------------------------
+   03. おすすめ映画の表示
+-------------------------------------------------- */
+
+.result-movie {
+  max-width: 620px;
+  margin: 10px auto 30px;
+  padding: 30px 35px;
+  background: #f5f7f2;
+  border: 1px solid #d6dfd3;
+}
+
+.result-movie-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.result-movie-label span {
+  font-family: "Hina Mincho", serif;
+  font-size: 30px;
+  font-style: italic;
+  color: var(--deep-green);
+}
+
+.result-movie-label p {
+  font-family: "Open Sans Condensed", sans-serif;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: var(--deep-green);
+}
+
+.result-movie > h2 {
+  font-family: "Hina Mincho", serif;
+  font-size: 27px;
+  font-weight: normal;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.result-movie .prescription-line {
+  margin: 22px 0;
+}
+
+.result-movie-info h3 {
+  font-family: "Hina Mincho", serif;
+  font-size: 16px;
+  font-weight: normal;
+  padding-left: 10px;
+  border-left: 3px solid var(--green);
+}
+
+.result-movie-info p {
+  font-size: 14px;
+  line-height: 2;
+  white-space: pre-wrap;
+}
+
+
+/* --------------------------------------------------
+   04. 処方者・映画詳細リンク
+-------------------------------------------------- */
+
+.result-pharmacist {
+  margin-top: 25px;
+  padding-top: 15px;
+  border-top: 1px dotted #c9cec5;
+}
+
+.result-pharmacist span {
+  font-family: "Open Sans Condensed", sans-serif;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--deep-green);
+}
+
+.result-pharmacist p {
+  font-family: "Hina Mincho", serif;
+  font-size: 14px;
+}
+
+.result-detail-link {
+  text-align: right;
+  margin-top: 25px;
+}
+
+.result-detail-link a {
+  color: var(--deep-green);
+  font-size: 13px;
+  text-decoration: none;
+  border-bottom: 1px solid var(--green);
+  padding-bottom: 4px;
+}
+
+
+/* --------------------------------------------------
+   05. 処方箋のメッセージ
+-------------------------------------------------- */
+
+.result-note {
+  text-align: center;
+  margin: 35px 0;
+}
+
+.result-note p {
+  font-family: "Hina Mincho", serif;
+  font-size: 16px;
+  letter-spacing: 2px;
+}
+
+
+/* --------------------------------------------------
+   06. おすすめ映画が見つからない場合
+-------------------------------------------------- */
+
+.no-result {
+  text-align: center;
+  padding: 60px 15px;
+}
+
+.no-result h2 {
+  margin: 20px 0;
+}
+
+.no-result > p:last-child {
+  font-size: 14px;
+  line-height: 2;
+}
+
+
+/* --------------------------------------------------
+   07. ページ下部のボタン
+-------------------------------------------------- */
+
+.prescription-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 30px 0;
+}
+
+.prescription-actions a {
+  display: inline-block;
+  padding: 11px 22px;
+  text-decoration: none;
+  font-size: 13px;
+  text-align: center;
+}
+
+.prescription-actions a:hover {
+  opacity: 0.75;
+}
+
+
+/* --------------------------------------------------
+   08. スマートフォン対応
+-------------------------------------------------- */
+
+@media (max-width: 600px) {
+
+  .prescription-result-page {
+    margin: 25px auto;
+    padding: 0 12px;
+  }
+
+  .result-message h2 {
+    font-size: 20px;
+  }
+
+  .result-movie {
+    padding: 25px 20px;
+  }
+
+  .result-movie > h2 {
+    font-size: 22px;
+  }
+
+  .prescription-actions {
+    flex-direction: column;
+    padding: 0 15px;
+  }
+
+}
+
+
+/* ==================================================
+          END OF DIAGNOSIS RESULT PAGE CSS
+   ================================================== */

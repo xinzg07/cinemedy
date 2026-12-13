@@ -1,0 +1,113 @@
+
+<div class="site-wrap form-page">
+
+
+  <!-- 投稿フォーム全体 -->
+  <section class="info-section" id="info">
+
+    <h2>Dispensing room</h2>
+    <p class="section-caption">調剤室</p>
+
+    <div class="tweets-container">
+
+      <%= form_for @tweet do |f| %>
+
+        <% if @tweet.errors.any? %>
+          <div class="error_messages">
+            <% @tweet.errors.full_messages.each do |message| %>
+              <p><%= message %></p>
+            <% end %>
+          </div>
+        <% end %>
+
+        <!-- 映画の情報 -->
+        <div class="field">
+          <%= f.label :name, "映画のタイトル" %>
+          <%= f.text_field :name, size: 30 %>
+        </div>
+
+        <div class="field">
+          <%= f.label :title, "こんな症状がある方へ" %>
+          <p class="field-hint">例）心が少し疲れてしまった方へ。<br>＊自由回答</p>
+          <%= f.text_field :title, size: "30x2" %>
+        </div>
+
+        <div class="field">
+          <%= f.label :about, "こんな効能があります！" %>
+          <p class="field-hint">
+            例）明日を前向きに迎えられるかもしれません。<br>＊自由回答
+          </p>
+          <%= f.text_area :about, size: "30x2" %>
+        </div>
+
+
+        <!-- タグ選択 -->
+        <div class="tag-category">
+          <h3>どんな気分の人におすすめですか？</h3>
+          <div class="tag-options">
+            <%= f.collection_check_boxes :tag_ids, Tag.where(category: "mood"), :id, :name do |b| %>
+              <span class="tag-option">
+                <%= b.check_box %>
+                <%= b.label %>
+              </span>
+            <% end %>
+          </div>
+        </div>
+
+        <div class="tag-category">
+          <h3>どんな鑑賞体験ができますか？</h3>
+          <div class="tag-options">
+            <%= f.collection_check_boxes :tag_ids, Tag.where(category: "experience"), :id, :name do |b| %>
+              <span class="tag-option">
+                <%= b.check_box %>
+                <%= b.label %>
+              </span>
+            <% end %>
+          </div>
+        </div>
+
+        <div class="tag-category">
+          <h3>どんな物語ですか？</h3>
+          <div class="tag-options">
+            <%= f.collection_check_boxes :tag_ids, Tag.where(category: "story"), :id, :name do |b| %>
+              <span class="tag-option">
+                <%= b.check_box %>
+                <%= b.label %>
+              </span>
+            <% end %>
+          </div>
+        </div>
+
+        <div class="tag-category">
+          <h3>どんな雰囲気の作品ですか？</h3>
+          <div class="tag-options">
+            <%= f.collection_check_boxes :tag_ids, Tag.where(category: "atmosphere"), :id, :name do |b| %>
+              <span class="tag-option">
+                <%= b.check_box %>
+                <%= b.label %>
+              </span>
+            <% end %>
+          </div>
+        </div>
+
+        <div class="tag-category">
+          <h3>観終わったあと、どんな気持ちになりますか？</h3>
+          <div class="tag-options">
+            <%= f.collection_check_boxes :tag_ids, Tag.where(category: "feeling"), :id, :name do |b| %>
+              <span class="tag-option">
+                <%= b.check_box %>
+                <%= b.label %>
+              </span>
+            <% end %>
+          </div>
+        </div>
+
+        <%= f.submit "処方箋をつくる"  %>
+
+      <% end %>
+
+      <%= link_to "トップページにもどる", tweets_path %>
+
+    </div>
+  </section>
+</div>

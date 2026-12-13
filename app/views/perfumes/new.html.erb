@@ -1,0 +1,197 @@
+
+<section class="info-section" id="info">
+
+  <div class="questionnaire-paper">
+
+    <!-- 問診票のヘッダー -->
+    <div class="questionnaire-header">
+      <h3>問 診 票</h3>
+    </div>
+
+    <%= form_for @perfume, html: { class: 'form-horizontal', role: 'form' } do |f| %>
+
+      <% if @perfume.errors.any? %>
+        <div class="questionnaire-error">
+          すべての質問に回答してください。
+        </div>
+      <% end %>
+
+      <div class="perfume-container">
+
+        <!-- Q1 -->
+        <fieldset class="tag-group">
+          <legend>
+            <span class="question-number">01</span>
+            最近、どんな毎日を過ごしていますか？
+          </legend>
+
+          <div class="question-option">
+            <%= f.radio_button :question1, "癒やし", id: "q1_1" %>
+            <label for="q1_1">ちょっと頑張りすぎている気がする</label>
+          </div>
+
+          <div class="question-option">
+            <%= f.radio_button :question1, "ぬくもり", id: "q1_2" %>
+            <label for="q1_2">誰かと話したい、誰かに会いたい</label>
+          </div>
+
+          <div class="question-option">
+            <%= f.radio_button :question1, "リフレッシュ", id: "q1_3" %>
+            <label for="q1_3">なんとなく同じ毎日の繰り返し</label>
+          </div>
+
+          <div class="question-option">
+            <%= f.radio_button :question1, "没入", id: "q1_4" %>
+            <label for="q1_4">何か新ことを始めたい</label>
+          </div>
+
+          <div class="question-option">
+            <%= f.radio_button :question1, "エンターテインメント", id: "q1_5" %>
+            <label for="q1_5">特に変わったことがない、穏やかな毎日</label>
+          </div>
+        </fieldset>
+
+        <!-- Q2 -->
+        <fieldset class="tag-group">
+          <legend>
+            <span class="question-number">02</span>
+            この中で、何が一番欲しいですか？
+          </legend>
+
+          <div class="question-option">
+            <%= f.radio_button :question2, "コメディ", id: "q2_1" %>
+            <label for="q2_1">思い切り笑える時間</label>
+          </div>
+
+          <div class="question-option">
+            <%= f.radio_button :question2, "感動", id: "q2_2" %>
+            <label for="q2_2">思い切り泣ける時間</label>
+          </div>
+
+          <div class="question-option">
+            <%= f.radio_button :question2, "スリル", id: "q2_3" %>
+            <label for="q2_3">胸が高鳴るような刺激</label>
+          </div>
+
+          <div class="question-option">
+            <%= f.radio_button :question2, "心温まる", id: "q2_4" %>
+            <label for="q2_4">誰かの優しさに触れること</label>
+          </div>
+
+          <div class="question-option">
+            <%= f.radio_button :question2, "思索", id: "q2_5" %>
+            <label for="q2_5">今まで知らなかった世界との出会い</label>
+          </div>
+        </fieldset>
+
+        <!-- Q3 -->
+        <fieldset class="tag-group">
+          <legend>
+            <span class="question-number">03</span>
+            今夜だけ、別の人生を生きられるとしたら？
+          </legend>
+
+          <div class="question-option">
+            <%= f.radio_button :question3, "人間ドラマ", id: "q3_1" %>
+            <label for="q3_1">たとえ苦難があろうとも、人と人との中で生きる喜びを味わいたい</label>
+          </div>
+
+          <div class="question-option">
+            <%= f.radio_button :question3, "恋愛・友情", id: "q3_2" %>
+            <label for="q3_2">誰かと恋に落ちたり、得難い友情を交わしたりしたい</label>
+          </div>
+
+          <div class="question-option">
+            <%= f.radio_button :question3, "ミステリー", id: "q3_3" %>
+            <label for="q3_3">謎を解き明かしたり、秘密を追いかけたりする人生</label>
+          </div>
+
+          <div class="question-option">
+            <%= f.radio_button :question3, "歴史・社会", id: "q3_4" %>
+            <label for="q3_4">どこかここではない場所、時代を生きる</label>
+          </div>
+
+          <div class="question-option">
+            <%= f.radio_button :question3, "ファンタジー・SF", id: "q3_5" %>
+            <label for="q3_5">不思議な、想像するだけでワクワクする世界を見たい</label>
+          </div>
+        </fieldset>
+
+        <!-- Q4 -->
+        <fieldset class="tag-group">
+          <legend>
+            <span class="question-number">04</span>
+            物語の中で、あなたが好きになる登場人物は？
+          </legend>
+
+          <div class="question-option">
+            <%= f.radio_button :question4, "明るい", id: "q4_1" %>
+            <label for="q4_1">思わず吹き出してしまうような瞬間</label>
+          </div>
+
+          <div class="question-option">
+            <%= f.radio_button :question4, "穏やか", id: "q4_2" %>
+            <label for="q4_2">言葉にできない思いが通じ合う瞬間</label>
+          </div>
+
+          <div class="question-option">
+            <%= f.radio_button :question4, "切ない", id: "q4_3" %>
+            <label for="q4_3">思いもよらない真実が明らかになり、涙する瞬間</label>
+          </div>
+
+          <div class="question-option">
+            <%= f.radio_button :question4, "シリアス", id: "q4_4" %>
+            <label for="q4_4">何かを懸けて必死に生きる人</label>
+          </div>
+
+          <div class="question-option">
+            <%= f.radio_button :question4, "メルヘン", id: "q4_5" %>
+            <label for="q4_5">美しい景色や音楽に心を奪われる</label>
+          </div>
+        </fieldset>
+
+        <!-- Q5 -->
+        <fieldset class="tag-group">
+          <legend>
+            <span class="question-number">05</span>
+            映画館を出る時、どんなものを持ち帰りたい？
+          </legend>
+
+          <div class="question-option">
+            <%= f.radio_button :question5, "前向き", id: "q5_1" %>
+            <label for="q5_1">明日も頑張ろうと思いたい</label>
+          </div>
+
+          <div class="question-option">
+            <%= f.radio_button :question5, "満足感", id: "q5_2" %>
+            <label for="q5_2">心が満たされて、誰かに優しくしたくなるような暖かさ</label>
+          </div>
+
+          <div class="question-option">
+            <%= f.radio_button :question5, "余韻", id: "q5_3" %>
+            <label for="q5_3">しばらく余韻に浸りたい</label>
+          </div>
+
+          <div class="question-option">
+            <%= f.radio_button :question5, "発見", id: "q5_4" %>
+            <label for="q5_4">今までとは違うものの見方、新しい考え方に出会いたい</label>
+          </div>
+
+          <div class="question-option">
+            <%= f.radio_button :question5, "高揚感", id: "q5_5" %>
+            <label for="q5_5">何もかも忘れて、楽しい気分のままでいたい</label>
+          </div>
+        </fieldset>
+
+      </div>
+
+      <!-- 問診終了 -->
+      <div class="questionnaire-submit">
+        <p>以上で問診は終了です。</p>
+        <%= f.submit "処方箋を発行する" %>
+      </div>
+
+    <% end %>
+
+  </div>
+</section>

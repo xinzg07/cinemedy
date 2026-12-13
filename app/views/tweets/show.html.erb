@@ -1,0 +1,43 @@
+<h1>映画の処方箋</h1>
+<h3>Tweet詳細</h3>
+<div class="tweet">
+  <p><%= @tweet.name %></p>
+  <p><%= @tweet.title %></p>
+  <p><%= @tweet.about %></p>
+  <p><%= @tweet.created_at %></p>
+<h3>作品のタグ</h3>
+
+ 
+
+<% categories = {
+  "mood" => "今の気分",
+  "experience" => "鑑賞体験",
+  "story" => "物語",
+  "atmosphere" => "作品の雰囲気",
+  "feeling" => "鑑賞後の感情"
+} %>
+
+ 
+
+<% categories.each do |category, label| %>
+  <div class="tag-group">
+
+    <h4><%= label %></h4>
+
+ 
+
+    <% @tweet.tags.where(category: category).each do |tag| %>
+
+      <span class="movie-tag"><%= tag.name %></span>
+
+    <% end %>
+
+  </div>
+
+ 
+
+<% end %>
+  <%= link_to "編集する", edit_tweet_path(@tweet) %>
+</div>
+
+<%= link_to "Tweet一覧に戻る", tweets_path %>

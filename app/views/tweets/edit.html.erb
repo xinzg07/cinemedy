@@ -1,0 +1,39 @@
+<%= form_for @tweet do |f| %>
+  <%= f.label :body %>
+  <%= f.text_field :name, :size => 50 %> 
+  <%= f.text_field :title, :size => 100 %> 
+  <%= f.text_field :about, :size => 140 %> 
+  <% categories = {
+  "mood" => "今の気分：どんな気分の人におすすめですか？",
+  "experience" => "鑑賞体験：どんな鑑賞体験ができますか？",
+  "story" => "物語：どんな物語ですか？",
+  "atmosphere" => "作品の雰囲気：どんな雰囲気の作品ですか？",
+  "feeling" => "鑑賞後の感情：観終わったあと、どんな気持ちになりますか？"
+} %>
+
+
+<p>各項目から最低1つ選択してください。（複数選択可）</p>
+<% categories.each do |category, label| %>
+  <fieldset class="tag-group">
+    <legend><%= label %></legend>
+    <%= f.collection_check_boxes :tag_ids, Tag.where(category: category), :id, :name do |b| %>
+      <label class="tag-option">
+        <%= b.check_box %>
+
+        <%= b.text %>
+
+      </label>
+
+ 
+
+    <% end %>
+
+ 
+
+  </fieldset>
+
+ 
+
+<% end %>
+  <%= f.submit "編集する" %>
+<% end %>

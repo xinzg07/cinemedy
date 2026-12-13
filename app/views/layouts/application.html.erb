@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>映画の処方箋 | Cinemedy</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Hina+Mincho&family=Cedarville+Cursive&family=Open+Sans+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
+    <%= javascript_importmap_tags %>
+  </head>
+
+  <body>
+    <div class="cinema-site">
+
+      <!-- ロゴ -->
+      <h1 class="site-logo">
+        <%= link_to "Cinemedy", root_path %>
+      </h1>
+
+      <!-- ハンバーガーボタン -->
+      <button
+        id="nav-toggle"
+        class="nav-toggle"
+        type="button"
+        aria-label="メニューを開く"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- ナビゲーション -->
+      <nav class="site-nav" id="site-nav">
+        <ul>
+
+
+          <% if user_signed_in? %>
+            <li>
+              <%= link_to "Log out",
+        destroy_user_session_path,
+        data: { turbo_method: :delete } %>
+            </li>
+          <% else %>
+            <li>
+              <%= link_to "Log in", new_user_session_path %>
+            </li>
+
+            <li>
+              <%= link_to "Sign up", new_user_registration_path %>
+            </li>
+          <% end %>
+        </ul>
+
+        <aside>CINEMEDY PHARMACY</aside>
+      </nav>
+
+      <!-- 各ページの内容 -->
+      <main>
+        <%= yield %>
+      </main>
+
+    </div>
+
+    <!-- フッター -->
+    <footer class="site-footer">
+      <p>CINEMEDY PHARMACY</p>
+      <p>Find a movie for your feelings.</p>
+    </footer>
+
+    <!-- ハンバーガーメニューの動き -->
+    <script>
+      document.addEventListener("turbo:load", function () {
+        const toggle = document.getElementById("nav-toggle");
+        const nav = document.getElementById("site-nav");
+
+        if (!toggle || !nav || toggle.dataset.initialized === "true") return;
+
+        toggle.dataset.initialized = "true";
+
+        toggle.addEventListener("click", function () {
+          const isOpen = nav.classList.toggle("is-open");
+
+          toggle.classList.toggle("is-active", isOpen);
+          toggle.setAttribute("aria-expanded", isOpen);
+        });
+
+        nav.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            nav.classList.remove("is-open");
+            toggle.classList.remove("is-active");
+            toggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      });
+    </script>
+
+  </body>
+</html>

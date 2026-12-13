@@ -1,0 +1,7 @@
+ja:
+  activerecord:
+    attributes:
+      tweet:
+        name: 投稿者の名前
+        title: 映画のタイトル
+        about: あらすじ

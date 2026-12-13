@@ -1,0 +1,73 @@
+
+<div class="site-wrap">
+
+  <!-- メインビジュアル -->
+  <header class="hero">
+
+    <div class="hero-text">
+      <p>映画の処方箋</p>
+    </div>
+
+    <p class="hero-subtitle">
+      Find a movie for your feelings.
+    </p>
+
+    <div class="hero-credit">
+      CINEMEDY PHARMACY
+    </div>
+
+  </header>
+
+ <!-- Information -->
+  <section class="info-section" id="info">
+
+    <h2>Information</h2>
+    <p class="section-caption">映画の処方箋って？</p>
+
+    <div class="info-item">
+      <span>About here</span>
+      <p>
+        <mark>Cinemedy</mark>は、映画の処方箋サイトです。映画の処方箋とは、今の気分や悩み、なりたい気分に合わせて、薬を処方するように映画を紹介するウェブサイトです。あなたの心に寄り添える作品が見つかりますように。
+      </p>
+    </div>
+
+  </section>
+
+
+  <!-- Main contents -->
+  <section class="main-section" id="main">
+
+    <h2>Contents</h2>
+    <p class="section-caption">処方箋</p>
+
+    <div class="content-item">
+
+      <h3>Questionnaire</h3>
+
+      <p>
+        いくつかの質問に答えると、今日のあなたに合いそうな映画を一本処方します。<br>
+        ・所要時間は約１分です<br>
+        ・ログインは必要ありません<br>
+        ・回答の内容は保存しません
+      </p>
+
+      <%= link_to "問診にすすむ", new_perfume_path, class: "content-link" %>
+
+    </div>
+
+    <div class="content-item" id="notebook">
+
+      <h3>Dispensing room</h3>
+
+      <p>
+        映画を処方箋として登録したい方はこちらからどうぞ。<br>
+        ・ログインが必要です<br>
+        ・ネタバレの配慮にご協力お願いいたします
+      </p>
+
+      <%= link_to "調剤室にいく", new_tweet_path,  class: "content-link"%>
+    </div>
+
+  </section>
+
+</div>
