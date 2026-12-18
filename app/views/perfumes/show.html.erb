@@ -1,18 +1,12 @@
 
-
 <div class="site-wrap prescription-result-page">
 
   <section class="prescription-paper">
 
     <!-- ヘッダー -->
     <header class="prescription-header">
-      <div class="prescription-brand">
-        <span class="prescription-brand-en">CINEMEDY PHARMACY</span>
-        <span class="prescription-brand-ja">映画の処方箋</span>
-      </div>
 
       <div class="prescription-date">
-        <span>ISSUED</span>
         <p><%= Time.current.strftime("%Y.%m.%d") %></p>
       </div>
     </header>
@@ -40,15 +34,14 @@
           <p><%= @recommended_movie.about %></p>
         </div>
 
-        <div class="result-detail-link">
-          <%= link_to "映画の詳細を見る →",
-              tweet_path(@recommended_movie.id) %>
-        </div>
+    
+
+        
 
       </section>
 
       <div class="result-note">
-        <p>用法：心の赴くままにご鑑賞ください。</p>
+        <p>用法：適量を守り、ご鑑賞ください。</p>
       </div>
 
     <% else %>
@@ -62,12 +55,6 @@
     <% end %>
 
     <div class="prescription-line"></div>
-
-    <!-- フッター -->
-    <footer class="prescription-footer">
-      <p>あなたの心に、ぴったりの一本を。</p>
-      <span>CINEMEDY PHARMACY</span>
-    </footer>
 
   </section>
 
@@ -84,8 +71,8 @@
         new_perfume_path,
         class: "prescription-edit" %>
 
-    <%= link_to "映画一覧に戻る",
-        tweets_path,
+    <%= link_to "トップに戻る",
+        root_path,
         class: "prescription-back" %>
 
   </div>
