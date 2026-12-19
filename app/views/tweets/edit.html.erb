@@ -1,39 +1,125 @@
-<%= form_for @tweet do |f| %>
-  <%= f.label :body %>
-  <%= f.text_field :name, :size => 50 %> 
-  <%= f.text_field :title, :size => 100 %> 
-  <%= f.text_field :about, :size => 140 %> 
-  <% categories = {
-  "mood" => "今の気分：どんな気分の人におすすめですか？",
-  "experience" => "鑑賞体験：どんな鑑賞体験ができますか？",
-  "story" => "物語：どんな物語ですか？",
-  "atmosphere" => "作品の雰囲気：どんな雰囲気の作品ですか？",
-  "feeling" => "鑑賞後の感情：観終わったあと、どんな気持ちになりますか？"
-} %>
 
+<div class="prescription-edit-page">
 
-<p>各項目から最低1つ選択してください。（複数選択可）</p>
-<% categories.each do |category, label| %>
-  <fieldset class="tag-group">
-    <legend><%= label %></legend>
-    <%= f.collection_check_boxes :tag_ids, Tag.where(category: category), :id, :name do |b| %>
-      <label class="tag-option">
-        <%= b.check_box %>
+  <div class="prescription-edit-paper">
 
-        <%= b.text %>
+    <!-- ヘッダー -->
+    <div class="edit-page-header">
+      <span class="edit-brand">Cinemedy</span>
+      <span class="edit-pharmacy">CINEMEDY PHARMACY</span>
+    </div>
 
-      </label>
+    <div class="edit-divider"></div>
 
- 
+    <!-- タイトル -->
+    <div class="edit-heading">
+      <p class="edit-en-title">EDIT YOUR PRESCRIPTION</p>
+      <h2>処方箋を編集する</h2>
+      <p>作品の情報やタグを変更できます。</p>
+    </div>
+
+    <%= form_for @tweet do |f| %>
+
+      <!-- 作品情報 -->
+      <div class="edit-section">
+
+        <h3 class="edit-section-title">
+          <span class="edit-number">01</span>
+          作品の情報
+        </h3>
+
+        <div class="edit-field">
+          <%= f.label :name, "作品名" %>
+          <p>映画・ドラマの名前を入力してください。</p>
+          <%= f.text_field :name, class: "prescription-input",
+              placeholder: "例：作品の名前" %>
+        </div>
+
+        <div class="edit-field">
+          <%= f.label :title, "キャッチコピー" %>
+          <p>この作品を一言で表すと？</p>
+          <%= f.text_field :title, class: "prescription-input",
+              placeholder: "例：心が温まる物語" %>
+        </div>
+
+        <div class="edit-field">
+          <%= f.label :about, "作品の紹介・おすすめポイント" %>
+          <p>どんな作品なのか、自由に紹介してください。</p>
+          <%= f.text_area :about, class: "prescription-input prescription-textarea",
+              placeholder: "作品の魅力やおすすめしたい理由など..." %>
+        </div>
+
+      </div>
+
+      <div class="edit-divider"></div>
+
+      <!-- タグ選択 -->
+      <div class="edit-section">
+
+        <h3 class="edit-section-title">
+          <span class="edit-number">02</span>
+          作品のタグ
+        </h3>
+
+        <p class="edit-instruction">
+          それぞれの項目から最低1つ選択してください。
+          <br>
+          複数のタグを選ぶこともできます。
+        </p>
+
+        <% categories = {
+          "mood" => ["今の気分", "どんな気分の人におすすめですか？"],
+          "experience" => ["鑑賞体験", "どんな鑑賞体験ができますか？"],
+          "story" => ["物語", "どんな物語ですか？"],
+          "atmosphere" => ["作品の雰囲気", "どんな雰囲気の作品ですか？"],
+          "feeling" => ["鑑賞後の感情", "観終わったあと、どんな気持ちになりますか？"]
+        } %>
+
+        <% categories.each do |category, info| %>
+
+          <div class="edit-tag-card">
+
+            <h4><%= info[0] %></h4>
+            <p class="edit-tag-description"><%= info[1] %></p>
+
+            <div class="edit-tag-options">
+
+              <%= f.collection_check_boxes(
+                :tag_ids,
+                Tag.where(category: category),
+                :id,
+                :name
+              ) do |b| %>
+
+                <%= b.label(class: "edit-tag-option") do %>
+                  <%= b.check_box %>
+                  <span><%= b.text %></span>
+                <% end %>
+
+              <% end %>
+
+            </div>
+
+          </div>
+
+        <% end %>
+
+      </div>
+
+      <!-- 保存ボタン -->
+      <div class="edit-submit-area">
+        <%= f.submit "変更を保存する",
+            class: "prescription-submit-btn" %>
+        <p>あなたの処方箋を、素敵な形に仕上げましょう。</p>
+      </div>
 
     <% end %>
 
- 
+  </div>
 
-  </fieldset>
+  <div class="edit-back-area">
+    <%= link_to "処方箋展示室に戻る", tweets_path,
+        class: "edit-back-btn" %>
+  </div>
 
- 
-
-<% end %>
-  <%= f.submit "編集する" %>
-<% end %>
+</div>

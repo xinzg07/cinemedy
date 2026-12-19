@@ -1,28 +1,87 @@
 
-<div class="site-wrap">
+<div class="gallery-page">
 
-  <!-- Information -->
-  <section class="info-section" id="info">
-
+  <!-- ページタイトル -->
+  <section class="gallery-heading">
+    <p class="gallery-en-title">CINEMEDY PHARMACY</p>
     <h2>Gallery</h2>
-    <p class="section-caption">処方箋展示室</p>
+    <p class="gallery-caption">処方箋展示室</p>
+    <p class="gallery-description">
+      これまでに作成した、映画の処方箋を並べています。
+    </p>
+  </section>
 
+  <!-- 映画一覧 -->
+  <div class="gallery-container">
 
-<div class="tweets-container">
+    <% @tweets.each do |t| %>
 
-  <% @tweets.each do |t| %>
+      <article class="gallery-card">
 
-    <div class="tweet">
-  
-      <%#　<%= t.user.email %>
-      <%= t.name %><br>
-      <%= t.title %><br>
-      <%= t.about %>
-      <%= link_to "詳細へ", tweet_path(t.id) %> 
-      <%= link_to "編集する", edit_tweet_path(t.id) %>
-      <%= button_to "削除する", tweet_path(t.id), method: :delete %>
-    </div><br><br>
+        <!-- カードヘッダー -->
+        <div class="gallery-card-header">
+          <span class="gallery-card-label">MOVIE PRESCRIPTION</span>
+          <span class="gallery-card-date">
+            <%= t.created_at.strftime("%Y.%m.%d") %>
+          </span>
+        </div>
 
-  <% end %>
+        <div class="gallery-divider"></div>
+
+        <!-- 作品情報 -->
+        <div class="gallery-movie-info">
+
+          <h3 class="gallery-movie-name">
+            <%= t.name %>
+          </h3>
+
+          <p class="gallery-movie-title">
+            <%= t.title %>
+          </p>
+
+          <p class="gallery-movie-about">
+            <%= t.about %>
+          </p>
+
+        </div>
+
+        <!-- タグ -->
+        <% if t.tags.present? %>
+          <div class="gallery-tags">
+            <% t.tags.each do |tag| %>
+              <span class="gallery-tag">
+                <%= tag.name %>
+              </span>
+            <% end %>
+          </div>
+        <% end %>
+
+        <div class="gallery-divider"></div>
+
+        <!-- 操作ボタン -->
+        <div class="gallery-actions">
+
+          <%= link_to "詳細を見る",
+              tweet_path(t.id),
+              class: "gallery-detail-btn" %>
+
+          <%= link_to "編集する",
+              edit_tweet_path(t.id),
+              class: "gallery-edit-btn" %>
+
+          <%= button_to "削除する",
+              tweet_path(t.id),
+              method: :delete,
+              class: "gallery-delete-btn",
+              form: { class: "gallery-delete-form" },
+              data: { turbo_confirm: "この処方箋を削除しますか？" } %>
+
+        </div>
+
+      </article>
+
+    <% end %>
+
+  </div>
 
 </div>

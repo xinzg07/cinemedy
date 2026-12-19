@@ -1,58 +1,79 @@
 
 
+
+
 /* =========================================
-  CINEMEDY PHARMACY
-  Rounded Simple Design
-  ========================================= */
+ CINEMEDY PHARMACY
+ Rounded Simple Design
+ ========================================= */
+
+
 
 
 /* フォント */
 @import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;600;700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap');
 
+
 /* =========================================
-  01. カラーパレット・基本設定
-  ========================================= */
+ 01. カラーパレット・基本設定
+ ========================================= */
+
+
 
 
 .cinema-site {
- --green: #8eaaa2;
- --deep-green: #52786f;
- --light-green: #e8f0ed;
+--green: #8eaaa2;
+--deep-green: #52786f;
+--light-green: #e8f0ed;
 
 
- --blue: #a8c9c9;
- --deep-blue: #648f91;
- --light-blue: #edf5f4;
 
 
- --beige: #e9dfcf;
- --light-beige: #f6f1e9;
+--blue: #a8c9c9;
+--deep-blue: #648f91;
+--light-blue: #edf5f4;
 
 
- --white: #fffefa;
- --text: #505d59;
- --muted: #899590;
 
 
- min-height: 100vh;
- background: var(--white);
- color: var(--text);
+--beige: #e9dfcf;
+--light-beige: #f6f1e9;
 
 
- font-family: 'Zen Maru Gothic', sans-serif;
- font-size: 15px;
- font-weight: 400;
- line-height: 1.9;
- letter-spacing: 0.03em;
- text-align: center;
+
+
+--white: #fffefa;
+--text: #505d59;
+--muted: #899590;
+
+
+
+
+min-height: 100vh;
+background: var(--white);
+color: var(--text);
+
+
+
+
+font-family: 'Zen Maru Gothic', sans-serif;
+font-size: 15px;
+font-weight: 400;
+line-height: 1.9;
+letter-spacing: 0.03em;
+text-align: center;
 }
+
+
 
 
 .cinema-site *,
 .cinema-site *::before,
 .cinema-site *::after {
- box-sizing: border-box;
+box-sizing: border-box;
 }
+
+
 
 
 .cinema-site h1,
@@ -61,30 +82,40 @@
 .cinema-site p,
 .cinema-site ul,
 .cinema-site dl {
- margin-top: 0;
+margin-top: 0;
 }
+
+
 
 
 .cinema-site h1,
 .cinema-site h2,
 .cinema-site h3 {
- font-weight: 700;
+font-weight: 700;
 }
+
+
 
 
 .cinema-site a {
- color: inherit;
- text-decoration: none;
+color: inherit;
+text-decoration: none;
 }
+
+
 
 
 .cinema-site button,
 .cinema-site input,
 .cinema-site textarea,
 .cinema-site select {
- font-family: inherit;
- font-size: 15px;
+font-family: inherit;
+font-size: 15px;
 }
+
+
+
+
 
 
 
@@ -102,101 +133,139 @@
 .questionnaire-brand,
 .questionnaire-subtitle,
 .questionnaire-footer {
- font-family: 'Comfortaa', 'Zen Maru Gothic', sans-serif;
+font-family: 'Comfortaa', 'Zen Maru Gothic', sans-serif;
 }
 
 
 
 
+
+
+
+
 /* =========================================
-  02. ロゴ
-  ========================================= */
+ 02. ロゴ
+ ========================================= */
+
+
 
 
 /* ロゴ */
 
 
+
+
 .site-logo {
- position: fixed;
- z-index: 20;
- top: 12px;
- left: 22px;
+position: fixed;
+z-index: 20;
+top: 12px;
+left: 22px;
 
 
- margin: 0;
- font-size: clamp(28px, 4vw, 45px);
- font-weight: 700;
- line-height: 1.3;
- letter-spacing: -0.04em;
+
+
+margin: 0;
+font-size: clamp(28px, 4vw, 45px);
+font-weight: 700;
+line-height: 1.3;
+letter-spacing: -0.04em;
 }
+
+
 
 
 .site-logo a {
- color: var(--deep-green);
+color: var(--deep-green);
 }
+
+
 
 
 /* 左側のメインタイトル */
 .hero-text {
- margin-top: 110px;
- text-align: center;
+margin-top: 110px;
+text-align: center;
 }
+
+
+
+
 
 
 
 
 /* =========================================
-  03. ナビゲーション
-  ========================================= */
+ 03. ナビゲーション
+ ========================================= */
+
+
 
 
 .site-nav {
- position: fixed;
- z-index: 20;
- top: 25px;
- right: 30px;
- text-align: right;
+position: fixed;
+z-index: 20;
+top: 25px;
+right: 30px;
+text-align: right;
 }
+
+
 
 
 .site-nav ul {
- padding: 0;
- margin: 0;
- list-style: none;
+padding: 0;
+margin: 0;
+list-style: none;
 }
+
+
 
 
 .site-nav ul li {
- display: inline-block;
- margin: 0 7px;
+display: inline-block;
+margin: 0 7px;
 }
+
+
 
 
 .site-nav ul li a {
- display: inline-block;
- padding: 8px 15px;
- border-radius: 30px;
+display: inline-block;
+padding: 8px 15px;
+border-radius: 30px;
 
 
- font-size: 14px;
- color: var(--deep-green);
 
 
- transition: 0.2s;
+font-size: 14px;
+color: var(--deep-green);
+
+
+
+
+transition: 0.2s;
 }
+
+
 
 
 .site-nav ul li a:hover {
- background: var(--light-green);
- color: var(--deep-blue);
+background: var(--light-green);
+color: var(--deep-blue);
 }
+
+
 
 
 .site-nav aside {
- margin: 8px 10px 0;
- font-size: 11px;
- color: var(--deep-blue);
+margin: 8px 10px 0;
+font-size: 11px;
+color: var(--deep-blue);
 }
+
+
+
+
 
 
 
@@ -204,24 +273,36 @@
 /* ハンバーガーボタン */
 
 
+
+
 .nav-toggle {
- display: none;
+display: none;
 }
+
+
+
+
 
 
 
 
 /* =========================================
-  04. メインレイアウト
-  ========================================= */
+ 04. メインレイアウト
+ ========================================= */
+
+
 
 
 .site-wrap {
- display: grid;
- grid-template-columns: 30% minmax(0, 70%);
- min-height: 100vh;
- padding: 0 15px;
+display: grid;
+grid-template-columns: 30% minmax(0, 70%);
+min-height: 100vh;
+padding: 0 15px;
 }
+
+
+
+
 
 
 
@@ -229,58 +310,80 @@
 /* 左側のビジュアル */
 
 
+
+
 .hero {
- grid-column: 1;
- grid-row: 1 / span 2;
+grid-column: 1;
+grid-row: 1 / span 2;
 
 
- position: sticky;
- top: 0;
- height: 100vh;
 
 
- background-image:
-   linear-gradient(
-     rgba(168, 201, 201, 0.4),
-     rgba(168, 201, 201, 0.4)
-   ),
-   url("blue-paper.jpg");
+position: sticky;
+top: 0;
+height: 100vh;
 
 
- background-position: center;
- background-size: cover;
+
+
+background-image:
+  linear-gradient(
+    rgba(168, 201, 201, 0.4),
+    rgba(168, 201, 201, 0.4)
+  ),
+  url("blue-paper.jpg");
+
+
+
+
+background-position: center;
+background-size: cover;
 }
+
+
 
 
 .hero-text {
- font-size: clamp(22px, 2.5vw, 34px);
- line-height: 1.8;
- color: var(--deep-green);
+font-size: clamp(22px, 2.5vw, 34px);
+line-height: 1.8;
+color: var(--deep-green);
 }
+
+
 
 
 .hero-text p {
- margin: 0;
+margin: 0;
 }
+
+
 
 
 .hero-subtitle {
- margin-top: 20px;
- font-size: 13px;
- color: var(--deep-blue);
+margin-top: 20px;
+font-size: 13px;
+color: var(--deep-blue);
 }
+
+
 
 
 .hero-credit {
- position: absolute;
- bottom: 25px;
- left: 0;
- width: 100%;
+position: absolute;
+bottom: 25px;
+left: 0;
+width: 100%;
 
 
- font-size: 11px;
- color: var(--deep-green);
+
+
+font-size: 11px;
+color: var(--deep-green);
 }
+
+
+
+
 
 
 
@@ -288,42 +391,60 @@
 /* 右側のコンテンツ */
 
 
+
+
 .info-section,
 .main-section {
- grid-column: 2;
- min-width: 0;
+grid-column: 2;
+min-width: 0;
 
 
- padding: 130px 3em 60px;
- text-align: left;
- overflow-wrap: anywhere;
+
+
+padding: 130px 3em 60px;
+text-align: left;
+overflow-wrap: anywhere;
 }
+
+
+
+
 
 
 
 
 /* =========================================
-  05. セクション・見出し
-  ========================================= */
+ 05. セクション・見出し
+ ========================================= */
+
+
 
 
 .info-section h2,
 .main-section h2 {
- margin-bottom: 8px;
+margin-bottom: 8px;
 
 
- font-size: 28px;
- text-align: center;
- color: var(--deep-green);
+
+
+font-size: 28px;
+text-align: center;
+color: var(--deep-green);
 }
+
+
 
 
 .section-caption {
- margin-bottom: 45px;
- font-size: 13px;
- text-align: center;
- color: var(--deep-blue);
+margin-bottom: 45px;
+font-size: 13px;
+text-align: center;
+color: var(--deep-blue);
 }
+
+
+
+
 
 
 
@@ -331,69 +452,97 @@
 /* 情報項目 */
 
 
+
+
 .info-item {
- padding: 18px 20px;
- margin-bottom: 12px;
+padding: 18px 20px;
+margin-bottom: 12px;
 
 
- border-radius: 18px;
- background: var(--light-beige);
+
+
+border-radius: 18px;
+background: var(--light-beige);
 }
+
+
 
 
 .info-item span {
- color: var(--deep-blue);
- font-family: 'Comfortaa', sans-serif;
- font-size: 14px;
+color: var(--deep-blue);
+font-family: 'Comfortaa', sans-serif;
+font-size: 14px;
 }
+
+
 
 
 .info-item p {
- margin: 8px 0;
+margin: 8px 0;
 }
+
+
 
 
 .info-description {
- width: 90%;
- margin: 50px auto 0;
+width: 90%;
+margin: 50px auto 0;
 }
+
+
 
 
 .info-description h3,
 .main-section h3 {
- display: inline-block;
- margin-top: 25px;
- margin-bottom: 15px;
- padding: 5px 15px;
+display: inline-block;
+margin-top: 25px;
+margin-bottom: 15px;
+padding: 5px 15px;
 
 
- border-radius: 20px;
- background: var(--light-green);
 
 
- font-size: 17px;
- color: var(--deep-green);
+border-radius: 20px;
+background: var(--light-green);
+
+
+
+
+font-size: 17px;
+color: var(--deep-green);
 }
+
+
 
 
 .info-description p {
- line-height: 2;
+line-height: 2;
 }
+
+
 
 
 .info-description dl {
- margin-top: 25px;
+margin-top: 25px;
 }
+
+
 
 
 .info-description dt {
- margin-top: 18px;
+margin-top: 18px;
 }
+
+
 
 
 .info-description dd {
- margin: 8px 0 15px 1em;
+margin: 8px 0 15px 1em;
 }
+
+
+
+
 
 
 
@@ -401,57 +550,81 @@
 /* マーカー */
 
 
+
+
 .cinema-site mark {
- padding: 0.2em 0.6em;
- border-radius: 8px;
- background: var(--beige);
- color: var(--text);
+padding: 0.2em 0.6em;
+border-radius: 8px;
+background: var(--beige);
+color: var(--text);
 }
+
+
+
+
 
 
 
 
 /* =========================================
-  06. メインコンテンツ
-  ========================================= */
+ 06. メインコンテンツ
+ ========================================= */
+
+
 
 
 .content-item {
- margin: 20px 0 30px;
- padding: 22px;
- border-radius: 20px;
- background: var(--light-beige);
+margin: 20px 0 30px;
+padding: 22px;
+border-radius: 20px;
+background: var(--light-beige);
 }
+
+
 
 
 .content-item p {
- margin-top: 8px;
- font-size: 15px;
- line-height: 1.9;
+margin-top: 8px;
+font-size: 15px;
+line-height: 1.9;
 }
+
+
 
 
 .content-link {
- display: inline-block;
- margin-top: 8px;
- padding: 9px 20px;
+display: inline-block;
+margin-top: 8px;
+padding: 9px 20px;
 
 
- border: none;
- border-radius: 30px;
 
 
- background: var(--green);
- color: var(--white) !important;
+border: none;
+border-radius: 30px;
 
 
- transition: 0.2s;
+
+
+background: var(--green);
+color: var(--white) !important;
+
+
+
+
+transition: 0.2s;
 }
+
+
 
 
 .content-link:hover {
- background: var(--deep-green);
+background: var(--deep-green);
 }
+
+
+
+
 
 
 
@@ -459,76 +632,106 @@
 /* ノート・気分リスト */
 
 
+
+
 .notebook-list,
 .mood-list {
- padding: 0;
- list-style: none;
+padding: 0;
+list-style: none;
 }
+
+
 
 
 .notebook-list li,
 .mood-list li {
- margin: 10px 0;
+margin: 10px 0;
 }
+
+
 
 
 .notebook-list a,
 .mood-list a {
- color: var(--deep-blue);
- border-bottom: 1px solid var(--blue);
+color: var(--deep-blue);
+border-bottom: 1px solid var(--blue);
 }
+
+
 
 
 .notebook-list a:hover,
 .mood-list a:hover {
- color: var(--deep-green);
+color: var(--deep-green);
 }
 
 
 
 
+
+
+
+
 /* =========================================
-  07. フッター
-  ========================================= */
+ 07. フッター
+ ========================================= */
+
+
 
 
 .site-footer {
- padding: 30px 15px;
- background: var(--light-beige);
- color: var(--deep-green);
+padding: 30px 15px;
+background: var(--light-beige);
+color: var(--deep-green);
 
 
- font-size: 12px;
+
+
+font-size: 12px;
 }
+
+
+
+
 
 
 
 
 /* =========================================
-  08. 映画投稿フォーム
-  ========================================= */
+ 08. 映画投稿フォーム
+ ========================================= */
+
+
 
 
 .tweets-container {
- width: 100%;
- max-width: 550px;
- margin: 0 auto;
- text-align: left;
+width: 100%;
+max-width: 550px;
+margin: 0 auto;
+text-align: left;
 }
+
+
 
 
 .tweets-container .field {
- margin-bottom: 22px;
+margin-bottom: 22px;
 }
+
+
 
 
 .tweets-container .field label {
- display: block;
- margin-bottom: 8px;
- color: var(--deep-green);
- font-size: 15px;
- font-weight: 700;
+display: block;
+margin-bottom: 8px;
+color: var(--deep-green);
+font-size: 15px;
+font-weight: 700;
 }
+
+
+
+
 
 
 
@@ -536,48 +739,68 @@
 /* 入力欄 */
 
 
+
+
 .tweets-container input[type="text"],
 .tweets-container textarea {
- width: 100%;
- padding: 13px 16px;
+width: 100%;
+padding: 13px 16px;
 
 
- border: 1px solid var(--beige);
- border-radius: 14px;
 
 
- background: var(--light-beige);
- color: var(--text);
+border: 1px solid var(--beige);
+border-radius: 14px;
 
 
- font-family: inherit;
- font-size: 15px;
 
 
- outline: none;
- transition: 0.2s;
+background: var(--light-beige);
+color: var(--text);
+
+
+
+
+font-family: inherit;
+font-size: 15px;
+
+
+
+
+outline: none;
+transition: 0.2s;
 }
+
+
 
 
 .tweets-container input[type="text"]:focus,
 .tweets-container textarea:focus {
- border-color: var(--blue);
- background: var(--white);
- box-shadow: 0 0 0 3px var(--light-blue);
+border-color: var(--blue);
+background: var(--white);
+box-shadow: 0 0 0 3px var(--light-blue);
 }
+
+
 
 
 .tweets-container textarea {
- min-height: 110px;
- resize: vertical;
- line-height: 1.8;
+min-height: 110px;
+resize: vertical;
+line-height: 1.8;
 }
+
+
 
 
 .tweets-container input::placeholder,
 .tweets-container textarea::placeholder {
- color: #a5afaa;
+color: #a5afaa;
 }
+
+
+
+
 
 
 
@@ -585,20 +808,30 @@
 /* 質問タイトル */
 
 
+
+
 .tweets-container h3 {
- display: block;
- margin-top: 35px;
- margin-bottom: 18px;
- padding: 8px 15px;
+display: block;
+margin-top: 35px;
+margin-bottom: 18px;
+padding: 8px 15px;
 
 
- border-radius: 12px;
- background: var(--light-green);
 
 
- color: var(--deep-green);
- font-size: 16px;
+border-radius: 12px;
+background: var(--light-green);
+
+
+
+
+color: var(--deep-green);
+font-size: 16px;
 }
+
+
+
+
 
 
 
@@ -606,37 +839,53 @@
 /* チェックボックス */
 
 
+
+
 .tweets-container input[type="checkbox"] {
- width: 18px;
- height: 18px;
- margin-right: 6px;
+width: 18px;
+height: 18px;
+margin-right: 6px;
 
 
- accent-color: var(--deep-green);
- vertical-align: middle;
- cursor: pointer;
+
+
+accent-color: var(--deep-green);
+vertical-align: middle;
+cursor: pointer;
 }
+
+
 
 
 .tweets-container input[type="checkbox"] + label {
- display: inline-block;
- margin: 5px 12px 5px 0;
+display: inline-block;
+margin: 5px 12px 5px 0;
 
 
- color: var(--text);
- font-size: 14px;
- vertical-align: middle;
- cursor: pointer;
 
 
- transition: 0.2s;
+color: var(--text);
+font-size: 14px;
+vertical-align: middle;
+cursor: pointer;
+
+
+
+
+transition: 0.2s;
 }
+
+
 
 
 .tweets-container input[type="checkbox"]:checked + label {
- color: var(--deep-green);
- font-weight: 700;
+color: var(--deep-green);
+font-weight: 700;
 }
+
+
+
+
 
 
 
@@ -644,32 +893,46 @@
 /* 投稿ボタン */
 
 
+
+
 .tweets-container input[type="submit"] {
- display: block;
- width: 65%;
- margin: 28px auto 15px;
- padding: 13px 20px;
+display: block;
+width: 65%;
+margin: 28px auto 15px;
+padding: 13px 20px;
 
 
- border: none;
- border-radius: 30px;
 
 
- background: var(--deep-green);
- color: var(--white);
+border: none;
+border-radius: 30px;
 
 
- font-family: inherit;
- font-size: 15px;
- cursor: pointer;
- transition: 0.2s;
+
+
+background: var(--deep-green);
+color: var(--white);
+
+
+
+
+font-family: inherit;
+font-size: 15px;
+cursor: pointer;
+transition: 0.2s;
 }
+
+
 
 
 .tweets-container input[type="submit"]:hover {
- background: var(--deep-blue);
- transform: translateY(-2px);
+background: var(--deep-blue);
+transform: translateY(-2px);
 }
+
+
+
+
 
 
 
@@ -677,15 +940,23 @@
 /* 一覧に戻る */
 
 
+
+
 .tweets-container a {
- display: block;
- width: fit-content;
- margin: 20px auto;
+display: block;
+width: fit-content;
+margin: 20px auto;
 
 
- color: var(--deep-blue);
- border-bottom: 1px solid var(--blue);
+
+
+color: var(--deep-blue);
+border-bottom: 1px solid var(--blue);
 }
+
+
+
+
 
 
 
@@ -693,40 +964,60 @@
 /* エラーメッセージ */
 
 
+
+
 .tweets-container .error_messages {
- margin-bottom: 25px;
- padding: 15px;
+margin-bottom: 25px;
+padding: 15px;
 
 
- border-radius: 14px;
- background: #f8eeee;
- color: #965f5f;
+
+
+border-radius: 14px;
+background: #f8eeee;
+color: #965f5f;
 }
+
+
+
+
 
 
 
 
 /* =========================================
-  09. 問診票
-  ========================================= */
+ 09. 問診票
+ ========================================= */
+
+
 
 
 .questionnaire-paper {
- max-width: 850px;
- margin: 65px auto 40px;
- padding: 45px 55px;
+max-width: 850px;
+margin: 65px auto 40px;
+padding: 45px 55px;
 
 
- border: none;
- border-radius: 28px;
 
 
- background: var(--white);
- box-shadow: 0 5px 25px rgba(82, 120, 111, 0.08);
+border: none;
+border-radius: 28px;
 
 
- color: var(--text);
+
+
+background: var(--white);
+box-shadow: 0 5px 25px rgba(82, 120, 111, 0.08);
+
+
+
+
+color: var(--text);
 }
+
+
+
+
 
 
 
@@ -734,54 +1025,76 @@
 /* 問診票ヘッダー */
 
 
+
+
 .questionnaire-header {
- margin-bottom: 40px;
- padding-bottom: 20px;
- border-bottom: 1px solid var(--beige);
+margin-bottom: 40px;
+padding-bottom: 20px;
+border-bottom: 1px solid var(--beige);
 }
+
+
 
 
 .questionnaire-brand {
- display: flex;
- justify-content: space-between;
- gap: 10px;
+display: flex;
+justify-content: space-between;
+gap: 10px;
 
 
- color: var(--deep-green);
- font-size: 12px;
+
+
+color: var(--deep-green);
+font-size: 12px;
 }
+
+
 
 
 .questionnaire-header h3 {
- margin: 30px 0 5px;
- text-align: center;
+margin: 30px 0 5px;
+text-align: center;
 
 
- color: var(--deep-green);
- font-size: 30px;
- letter-spacing: 0.05em;
+
+
+color: var(--deep-green);
+font-size: 30px;
+letter-spacing: 0.05em;
 }
+
+
 
 
 .questionnaire-subtitle {
- text-align: center;
- color: var(--deep-blue);
- font-size: 12px;
+text-align: center;
+color: var(--deep-blue);
+font-size: 12px;
 }
+
+
 
 
 .questionnaire-info {
- display: flex;
- justify-content: space-between;
+display: flex;
+justify-content: space-between;
 
 
- margin-top: 30px;
- padding-top: 12px;
 
 
- border-top: 1px dotted var(--beige);
- font-size: 13px;
+margin-top: 30px;
+padding-top: 12px;
+
+
+
+
+border-top: 1px dotted var(--beige);
+font-size: 13px;
 }
+
+
+
+
 
 
 
@@ -789,47 +1102,67 @@
 /* 質問欄 */
 
 
+
+
 .perfume-container {
- width: 100%;
+width: 100%;
 }
+
+
 
 
 .tag-group {
- min-width: 0;
- margin: 0 0 25px;
- padding: 22px 25px;
+min-width: 0;
+margin: 0 0 25px;
+padding: 22px 25px;
 
 
- border: none;
- border-radius: 20px;
 
 
- background: var(--light-beige);
+border: none;
+border-radius: 20px;
+
+
+
+
+background: var(--light-beige);
 }
+
+
 
 
 .tag-group legend {
- padding: 0 10px;
- color: var(--deep-green);
- font-size: 17px;
- font-weight: 700;
+padding: 0 10px;
+color: var(--deep-green);
+font-size: 17px;
+font-weight: 700;
 }
+
+
 
 
 .question-number {
- display: inline-block;
- margin-right: 10px;
- padding: 4px 10px;
+display: inline-block;
+margin-right: 10px;
+padding: 4px 10px;
 
 
- border-radius: 20px;
- background: var(--light-green);
 
 
- color: var(--deep-green);
- font-family: 'Comfortaa', sans-serif;
- font-size: 12px;
+border-radius: 20px;
+background: var(--light-green);
+
+
+
+
+color: var(--deep-green);
+font-family: 'Comfortaa', sans-serif;
+font-size: 12px;
 }
+
+
+
+
 
 
 
@@ -837,32 +1170,44 @@
 /* 選択肢 */
 
 
+
+
 .question-option {
- display: flex;
- align-items: center;
- gap: 12px;
- margin: 13px 0;
+display: flex;
+align-items: center;
+gap: 12px;
+margin: 13px 0;
 }
+
+
 
 
 .question-option input[type="radio"] {
- flex-shrink: 0;
- width: 18px;
- height: 18px;
- margin: 0;
+flex-shrink: 0;
+width: 18px;
+height: 18px;
+margin: 0;
 
 
- accent-color: var(--deep-green);
+
+
+accent-color: var(--deep-green);
 }
+
+
 
 
 .question-option label {
- margin: 0;
- color: var(--text);
- font-size: 15px;
- cursor: pointer;
- line-height: 1.7;
+margin: 0;
+color: var(--text);
+font-size: 15px;
+cursor: pointer;
+line-height: 1.7;
 }
+
+
+
+
 
 
 
@@ -870,15 +1215,23 @@
 /* エラー表示 */
 
 
+
+
 .questionnaire-error {
- margin-bottom: 25px;
- padding: 14px 18px;
+margin-bottom: 25px;
+padding: 14px 18px;
 
 
- border-radius: 14px;
- background: var(--light-blue);
- color: var(--text);
+
+
+border-radius: 14px;
+background: var(--light-blue);
+color: var(--text);
 }
+
+
+
+
 
 
 
@@ -886,43 +1239,61 @@
 /* 送信部分 */
 
 
+
+
 .questionnaire-submit {
- margin: 40px 0;
- text-align: center;
+margin: 40px 0;
+text-align: center;
 }
+
+
 
 
 .questionnaire-submit p {
- margin-bottom: 20px;
- color: var(--deep-green);
- font-size: 15px;
+margin-bottom: 20px;
+color: var(--deep-green);
+font-size: 15px;
 }
+
+
 
 
 .questionnaire-submit input[type="submit"] {
- width: 60%;
- padding: 14px 20px;
+width: 60%;
+padding: 14px 20px;
 
 
- border: none;
- border-radius: 30px;
 
 
- background: var(--deep-green);
- color: var(--white);
+border: none;
+border-radius: 30px;
 
 
- font-family: inherit;
- font-size: 15px;
- cursor: pointer;
- transition: 0.2s;
+
+
+background: var(--deep-green);
+color: var(--white);
+
+
+
+
+font-family: inherit;
+font-size: 15px;
+cursor: pointer;
+transition: 0.2s;
 }
+
+
 
 
 .questionnaire-submit input[type="submit"]:hover {
- background: var(--deep-blue);
- transform: translateY(-2px);
+background: var(--deep-blue);
+transform: translateY(-2px);
 }
+
+
+
+
 
 
 
@@ -930,33 +1301,49 @@
 /* 問診票フッター */
 
 
+
+
 .questionnaire-footer {
- display: flex;
- justify-content: space-between;
- gap: 10px;
+display: flex;
+justify-content: space-between;
+gap: 10px;
 
 
- padding-top: 15px;
- border-top: 1px solid var(--beige);
 
 
- color: var(--deep-green);
- font-size: 12px;
+padding-top: 15px;
+border-top: 1px solid var(--beige);
+
+
+
+
+color: var(--deep-green);
+font-size: 12px;
 }
+
+
+
+
 
 
 
 
 /* =========================================
-  10. 診断結果ページ
-  ========================================= */
+ 10. 診断結果ページ
+ ========================================= */
+
+
 
 
 .prescription-result-page {
- max-width: 900px;
- margin: 45px auto;
- padding: 0 20px;
+max-width: 900px;
+margin: 45px auto;
+padding: 0 20px;
 }
+
+
+
+
 
 
 
@@ -964,31 +1351,43 @@
 /* タイトル */
 
 
+
+
 .result-message {
- padding: 20px 0 35px;
- text-align: center;
+padding: 20px 0 35px;
+text-align: center;
 }
+
+
 
 
 .result-eyebrow {
- font-family: 'Comfortaa', sans-serif;
- font-size: 12px;
- color: var(--deep-green);
+font-family: 'Comfortaa', sans-serif;
+font-size: 12px;
+color: var(--deep-green);
 }
+
+
 
 
 .result-message h2,
 .no-result h2 {
- font-size: 24px;
- font-weight: 700;
- color: var(--deep-green);
+font-size: 24px;
+font-weight: 700;
+color: var(--deep-green);
 }
+
+
 
 
 .result-message > p:last-child {
- font-size: 15px;
- line-height: 1.9;
+font-size: 15px;
+line-height: 1.9;
 }
+
+
+
+
 
 
 
@@ -996,72 +1395,98 @@
 /* おすすめ映画カード */
 
 
+
+
 .result-movie {
- max-width: 620px;
- margin: 10px auto 30px;
- padding: 35px;
+max-width: 620px;
+margin: 10px auto 30px;
+padding: 35px;
 
 
- border: none;
- border-radius: 25px;
 
 
- background: var(--light-beige);
- box-shadow: 0 5px 20px rgba(82, 120, 111, 0.07);
+border: none;
+border-radius: 25px;
+
+
+
+
+background: var(--light-beige);
+box-shadow: 0 5px 20px rgba(82, 120, 111, 0.07);
 }
+
+
 
 
 .result-movie-label {
- display: flex;
- align-items: center;
- gap: 12px;
- margin-bottom: 20px;
+display: flex;
+align-items: center;
+gap: 12px;
+margin-bottom: 20px;
 }
+
+
 
 
 .result-movie-label span {
- font-family: 'Comfortaa', sans-serif;
- font-size: 25px;
- color: var(--deep-green);
+font-family: 'Comfortaa', sans-serif;
+font-size: 25px;
+color: var(--deep-green);
 }
+
+
 
 
 .result-movie-label p {
- font-family: 'Comfortaa', sans-serif;
- font-size: 12px;
- color: var(--deep-green);
+font-family: 'Comfortaa', sans-serif;
+font-size: 12px;
+color: var(--deep-green);
 }
+
+
 
 
 .result-movie > h2 {
- margin: 0;
- font-size: 26px;
- font-weight: 700;
- line-height: 1.6;
- color: var(--deep-green);
+margin: 0;
+font-size: 26px;
+font-weight: 700;
+line-height: 1.6;
+color: var(--deep-green);
 }
+
+
 
 
 .result-movie .prescription-line {
- margin: 22px 0;
+margin: 22px 0;
 }
+
+
 
 
 .result-movie-info h3 {
- padding-left: 12px;
- border-left: 4px solid var(--green);
+padding-left: 12px;
+border-left: 4px solid var(--green);
 
 
- font-size: 17px;
- color: var(--deep-green);
+
+
+font-size: 17px;
+color: var(--deep-green);
 }
+
+
 
 
 .result-movie-info p {
- font-size: 15px;
- line-height: 2;
- white-space: pre-wrap;
+font-size: 15px;
+line-height: 2;
+white-space: pre-wrap;
 }
+
+
+
+
 
 
 
@@ -1069,37 +1494,51 @@
 /* 処方者・詳細リンク */
 
 
+
+
 .result-pharmacist {
- margin-top: 25px;
- padding-top: 18px;
- border-top: 1px dotted var(--beige);
+margin-top: 25px;
+padding-top: 18px;
+border-top: 1px dotted var(--beige);
 }
+
+
 
 
 .result-pharmacist span {
- font-family: 'Comfortaa', sans-serif;
- font-size: 11px;
- color: var(--deep-green);
+font-family: 'Comfortaa', sans-serif;
+font-size: 11px;
+color: var(--deep-green);
 }
+
+
 
 
 .result-pharmacist p {
- font-size: 15px;
+font-size: 15px;
 }
+
+
 
 
 .result-detail-link {
- margin-top: 25px;
- text-align: right;
+margin-top: 25px;
+text-align: right;
 }
+
+
 
 
 .result-detail-link a {
- color: var(--deep-blue);
- font-size: 14px;
- border-bottom: 1px solid var(--blue);
- padding-bottom: 4px;
+color: var(--deep-blue);
+font-size: 14px;
+border-bottom: 1px solid var(--blue);
+padding-bottom: 4px;
 }
+
+
+
+
 
 
 
@@ -1107,16 +1546,24 @@
 /* 処方箋メッセージ */
 
 
+
+
 .result-note {
- margin: 35px 0;
- text-align: center;
+margin: 35px 0;
+text-align: center;
 }
+
+
 
 
 .result-note p {
- font-size: 16px;
- color: var(--deep-green);
+font-size: 16px;
+color: var(--deep-green);
 }
+
+
+
+
 
 
 
@@ -1124,21 +1571,31 @@
 /* おすすめ映画がない場合 */
 
 
+
+
 .no-result {
- padding: 60px 15px;
- text-align: center;
+padding: 60px 15px;
+text-align: center;
 }
+
+
 
 
 .no-result h2 {
- margin: 20px 0;
+margin: 20px 0;
 }
+
+
 
 
 .no-result > p:last-child {
- font-size: 15px;
- line-height: 2;
+font-size: 15px;
+line-height: 2;
 }
+
+
+
+
 
 
 
@@ -1146,139 +1603,191 @@
 /* 結果ページのボタン */
 
 
+
+
 .prescription-actions {
- display: flex;
- justify-content: center;
- flex-wrap: wrap;
- gap: 12px;
- margin: 30px 0;
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 12px;
+margin: 30px 0;
 }
+
+
 
 
 .prescription-actions a {
- display: inline-block;
- padding: 12px 24px;
+display: inline-block;
+padding: 12px 24px;
 
 
- border-radius: 30px;
- background: var(--deep-green);
- color: var(--white);
 
 
- font-size: 14px;
- text-align: center;
- transition: 0.2s;
+border-radius: 30px;
+background: var(--deep-green);
+color: var(--white);
+
+
+
+
+font-size: 14px;
+text-align: center;
+transition: 0.2s;
 }
+
+
 
 
 .prescription-actions a:hover {
- background: var(--deep-blue);
- transform: translateY(-2px);
+background: var(--deep-blue);
+transform: translateY(-2px);
 }
+
+
+
+
 
 
 
 
 /* =========================================
-  11. タグ管理ページ
-  ========================================= */
+ 11. タグ管理ページ
+ ========================================= */
+
+
 
 
 .tag-management {
- max-width: 850px;
- margin: 100px auto 50px;
- padding: 30px;
- color: var(--text);
+max-width: 850px;
+margin: 100px auto 50px;
+padding: 30px;
+color: var(--text);
 }
+
+
 
 
 .tag-management h1 {
- text-align: center;
- color: var(--deep-green);
- font-size: 28px;
+text-align: center;
+color: var(--deep-green);
+font-size: 28px;
 }
+
+
 
 
 .tag-management-subtitle {
- text-align: center;
- font-size: 13px;
- color: var(--deep-blue);
+text-align: center;
+font-size: 13px;
+color: var(--deep-blue);
 }
+
+
 
 
 .tag-add-button {
- display: block;
- margin: 30px 0;
- padding: 13px 20px;
+display: block;
+margin: 30px 0;
+padding: 13px 20px;
 
 
- border-radius: 30px;
- background: var(--deep-green);
- color: var(--white);
 
 
- text-align: center;
- transition: 0.2s;
+border-radius: 30px;
+background: var(--deep-green);
+color: var(--white);
+
+
+
+
+text-align: center;
+transition: 0.2s;
 }
+
+
 
 
 .tag-add-button:hover {
- background: var(--deep-blue);
+background: var(--deep-blue);
 }
+
+
 
 
 .tag-management-group {
- margin-bottom: 25px;
- padding: 22px;
+margin-bottom: 25px;
+padding: 22px;
 
 
- border: none;
- border-radius: 20px;
- background: var(--light-beige);
+
+
+border: none;
+border-radius: 20px;
+background: var(--light-beige);
 }
+
+
 
 
 .tag-management-group h2 {
- margin: 0 0 15px;
- padding-bottom: 10px;
+margin: 0 0 15px;
+padding-bottom: 10px;
 
 
- border-bottom: 1px solid var(--beige);
 
 
- color: var(--deep-green);
- font-size: 18px;
+border-bottom: 1px solid var(--beige);
+
+
+
+
+color: var(--deep-green);
+font-size: 18px;
 }
+
+
 
 
 .tag-management-row {
- display: grid;
- grid-template-columns: 1fr 2fr auto;
- align-items: center;
- gap: 15px;
+display: grid;
+grid-template-columns: 1fr 2fr auto;
+align-items: center;
+gap: 15px;
 
 
- padding: 15px 0;
- border-bottom: 1px dotted var(--beige);
- text-align: left;
+
+
+padding: 15px 0;
+border-bottom: 1px dotted var(--beige);
+text-align: left;
 }
+
+
 
 
 .tag-management-row strong {
- color: var(--deep-green);
- overflow-wrap: anywhere;
+color: var(--deep-green);
+overflow-wrap: anywhere;
 }
+
+
 
 
 .tag-management-row p {
- margin: 0;
- font-size: 15px;
+margin: 0;
+font-size: 15px;
 }
+
+
 
 
 .tag-management-row:last-child {
- border-bottom: none;
+border-bottom: none;
 }
+
+
+
+
 
 
 
@@ -1286,51 +1795,71 @@
 /* タグ編集・削除ボタン */
 
 
+
+
 .tag-actions {
- display: flex;
- align-items: center;
- gap: 8px;
+display: flex;
+align-items: center;
+gap: 8px;
 }
+
+
 
 
 .tag-actions form {
- margin: 0;
+margin: 0;
 }
+
+
 
 
 .tag-edit-button,
 .tag-delete-button {
- display: inline-block;
- padding: 7px 14px;
+display: inline-block;
+padding: 7px 14px;
 
 
- border: none;
- border-radius: 20px;
 
 
- background: var(--light-green);
- font-size: 13px;
- text-decoration: none;
- cursor: pointer;
- font-family: inherit;
- white-space: nowrap;
+border: none;
+border-radius: 20px;
+
+
+
+
+background: var(--light-green);
+font-size: 13px;
+text-decoration: none;
+cursor: pointer;
+font-family: inherit;
+white-space: nowrap;
 }
+
+
 
 
 .tag-edit-button {
- color: var(--deep-green);
+color: var(--deep-green);
 }
+
+
 
 
 .tag-delete-button {
- background: #f5e9e5;
- color: #a65b5b;
+background: #f5e9e5;
+color: #a65b5b;
 }
+
+
 
 
 .tag-alert {
- color: #a65b5b;
+color: #a65b5b;
 }
+
+
+
+
 
 
 
@@ -1338,1021 +1867,2262 @@
 /* タグ編集フォーム */
 
 
+
+
 .tag-form-group {
- margin: 25px 0;
- text-align: left;
+margin: 25px 0;
+text-align: left;
 }
+
+
 
 
 .tag-form-group label {
- display: block;
- margin-bottom: 10px;
- color: var(--deep-green);
- font-weight: 700;
+display: block;
+margin-bottom: 10px;
+color: var(--deep-green);
+font-weight: 700;
 }
+
+
 
 
 .tag-form-group input,
 .tag-form-group textarea {
- width: 100%;
- padding: 13px 16px;
+width: 100%;
+padding: 13px 16px;
 
 
- border: 1px solid var(--beige);
- border-radius: 14px;
 
 
- background: var(--light-beige);
- color: var(--text);
+border: 1px solid var(--beige);
+border-radius: 14px;
 
 
- font-family: inherit;
- font-size: 15px;
+
+
+background: var(--light-beige);
+color: var(--text);
+
+
+
+
+font-family: inherit;
+font-size: 15px;
 }
+
+
 
 
 .tag-form-group textarea {
- min-height: 110px;
+min-height: 110px;
 }
+
+
+
+
 
 
 
 
 /* =========================================
-  12. タブレット対応
-  ========================================= */
+ 12. タブレット対応
+ ========================================= */
+
+
 
 
 @media screen and (min-width: 768px) and (max-width: 1023px) {
 
 
- .site-wrap {
-   grid-template-columns: 35% minmax(0, 65%);
- }
 
 
- .info-section,
- .main-section {
-   padding-left: 2em;
-   padding-right: 2em;
- }
+.site-wrap {
+  grid-template-columns: 35% minmax(0, 65%);
 }
 
 
 
 
+.info-section,
+.main-section {
+  padding-left: 2em;
+  padding-right: 2em;
+}
+}
+
+
+
+
+
+
+
+
 /* =========================================
-  13. スマートフォン対応
-  ========================================= */
+ 13. スマートフォン対応
+ ========================================= */
+
+
 
 
 @media screen and (max-width: 767px) {
 
 
- .site-wrap {
-   display: block;
-   padding: 0 8px;
- }
 
 
- .site-logo {
-   position: absolute;
-   top: 12px;
-   left: 15px;
-   font-size: 30px;
- }
-
-
- .hero {
-   width: 100%;
-   min-height: 65vh;
-   height: auto;
-   padding: 120px 20px 70px;
-   position: relative;
- }
-
-
- .hero-text {
-   font-size: 28px;
- }
-
-
- .hero-subtitle {
-   margin-top: 8px;
-   font-size: 12px;
- }
-
-
- .hero-credit {
-   bottom: 10px;
-   font-size: 10px;
- }
-
-
- .info-section,
- .main-section {
-   width: 100%;
-   padding: 60px 8% 35px;
- }
-
-
- .info-section h2,
- .main-section h2 {
-   font-size: 25px;
- }
-
-
- .info-description {
-   width: 100%;
- }
-
-
-
-
- /* ハンバーガーメニュー */
-
-
- .nav-toggle {
-   display: block;
-   position: fixed;
-   top: 20px;
-   right: 20px;
-   z-index: 40;
-
-
-   width: 35px;
-   height: 30px;
-   padding: 0;
-
-
-   border: none;
-   border-radius: 10px;
-   background: var(--light-green);
-
-
-   cursor: pointer;
- }
-
-
- .nav-toggle span {
-   position: absolute;
-   left: 8px;
-   width: 19px;
-   height: 2px;
-
-
-   border-radius: 5px;
-   background: var(--deep-green);
-   transition: 0.3s;
- }
-
-
- .nav-toggle span:nth-child(1) {
-   top: 8px;
- }
-
-
- .nav-toggle span:nth-child(2) {
-   top: 14px;
- }
-
-
- .nav-toggle span:nth-child(3) {
-   top: 20px;
- }
-
-
- .nav-toggle.is-active span:nth-child(1) {
-   top: 14px;
-   transform: rotate(45deg);
-   background: white;
- }
-
-
- .nav-toggle.is-active span:nth-child(2) {
-   opacity: 0;
- }
-
-
- .nav-toggle.is-active span:nth-child(3) {
-   top: 14px;
-   transform: rotate(-45deg);
-   background: white;
- }
-
-
-
-
- /* スマホ用ナビ */
-
-
- .site-nav {
-   display: none;
-   position: fixed;
-   inset: 0;
-   z-index: 30;
-
-
-   width: 100%;
-   height: 100vh;
-   padding: 18vh 20px 30px;
-
-
-   background: rgba(82, 120, 111, 0.97);
-   text-align: center;
-   overflow-y: auto;
- }
-
-
- .site-nav.is-open {
-   display: block;
- }
-
-
- .site-nav ul li {
-   display: block;
-   margin: 22px 0;
- }
-
-
- .site-nav ul li a {
-   color: white;
-   font-size: 22px;
- }
-
-
- .site-nav aside {
-   margin-top: 35px;
-   color: var(--light-green);
- }
-
-
-
-
- /* 投稿フォーム */
-
-
- .tweets-container {
-   padding: 0 5px;
- }
-
-
- .tweets-container input[type="submit"] {
-   width: 85%;
- }
-
-
-
-
- /* 問診票 */
-
-
- .questionnaire-paper {
-   margin: 35px auto 25px;
-   padding: 25px 18px;
-   border-radius: 22px;
- }
-
-
- .questionnaire-header {
-   margin-bottom: 30px;
- }
-
-
- .questionnaire-header h3 {
-   margin-top: 25px;
-   font-size: 24px;
- }
-
-
- .questionnaire-info {
-   flex-direction: column;
-   gap: 5px;
-   font-size: 12px;
- }
-
-
- .tag-group {
-   padding: 17px 13px;
-   margin-bottom: 20px;
- }
-
-
- .tag-group legend {
-   font-size: 15px;
- }
-
-
- .question-option {
-   gap: 9px;
-   margin: 12px 0;
- }
-
-
- .questionnaire-submit input[type="submit"] {
-   width: 85%;
- }
-
-
- .questionnaire-footer {
-   flex-direction: column;
-   text-align: center;
- }
-
-
-
-
- /* 診断結果 */
-
-
- .prescription-result-page {
-   margin: 25px auto;
-   padding: 0 12px;
- }
-
-
- .result-message h2 {
-   font-size: 21px;
- }
-
-
- .result-movie {
-   padding: 25px 20px;
-   border-radius: 20px;
- }
-
-
- .result-movie > h2 {
-   font-size: 22px;
- }
-
-
- .prescription-actions {
-   flex-direction: column;
-   padding: 0 15px;
- }
-
-
-
-
- /* タグ管理 */
-
-
- .tag-management {
-   margin-top: 80px;
-   padding: 15px;
- }
-
-
- .tag-management-row {
-   grid-template-columns: 1fr;
-   gap: 5px;
- }
-
-
- .tag-actions {
-   justify-content: flex-end;
- }
-
-
- .site-footer {
-   padding: 25px 10px;
- }
+.site-wrap {
+  display: block;
+  padding: 0 8px;
 }
+
+
+
+
+.site-logo {
+  position: absolute;
+  top: 12px;
+  left: 15px;
+  font-size: 30px;
+}
+
+
+
+
+.hero {
+  width: 100%;
+  min-height: 65vh;
+  height: auto;
+  padding: 120px 20px 70px;
+  position: relative;
+}
+
+
+
+
+.hero-text {
+  font-size: 28px;
+}
+
+
+
+
+.hero-subtitle {
+  margin-top: 8px;
+  font-size: 12px;
+}
+
+
+
+
+.hero-credit {
+  bottom: 10px;
+  font-size: 10px;
+}
+
+
+
+
+.info-section,
+.main-section {
+  width: 100%;
+  padding: 60px 8% 35px;
+}
+
+
+
+
+.info-section h2,
+.main-section h2 {
+  font-size: 25px;
+}
+
+
+
+
+.info-description {
+  width: 100%;
+}
+
+
+
+
+
+
+
+
+/* ハンバーガーメニュー */
+
+
+
+
+.nav-toggle {
+  display: block;
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 40;
+
+
+
+
+  width: 35px;
+  height: 30px;
+  padding: 0;
+
+
+
+
+  border: none;
+  border-radius: 10px;
+  background: var(--light-green);
+
+
+
+
+  cursor: pointer;
+}
+
+
+
+
+.nav-toggle span {
+  position: absolute;
+  left: 8px;
+  width: 19px;
+  height: 2px;
+
+
+
+
+  border-radius: 5px;
+  background: var(--deep-green);
+  transition: 0.3s;
+}
+
+
+
+
+.nav-toggle span:nth-child(1) {
+  top: 8px;
+}
+
+
+
+
+.nav-toggle span:nth-child(2) {
+  top: 14px;
+}
+
+
+
+
+.nav-toggle span:nth-child(3) {
+  top: 20px;
+}
+
+
+
+
+.nav-toggle.is-active span:nth-child(1) {
+  top: 14px;
+  transform: rotate(45deg);
+  background: white;
+}
+
+
+
+
+.nav-toggle.is-active span:nth-child(2) {
+  opacity: 0;
+}
+
+
+
+
+.nav-toggle.is-active span:nth-child(3) {
+  top: 14px;
+  transform: rotate(-45deg);
+  background: white;
+}
+
+
+
+
+
+
+
+
+/* スマホ用ナビ */
+
+
+
+
+.site-nav {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+
+
+
+
+  width: 100%;
+  height: 100vh;
+  padding: 18vh 20px 30px;
+
+
+
+
+  background: rgba(82, 120, 111, 0.97);
+  text-align: center;
+  overflow-y: auto;
+}
+
+
+
+
+.site-nav.is-open {
+  display: block;
+}
+
+
+
+
+.site-nav ul li {
+  display: block;
+  margin: 22px 0;
+}
+
+
+
+
+.site-nav ul li a {
+  color: white;
+  font-size: 22px;
+}
+
+
+
+
+.site-nav aside {
+  margin-top: 35px;
+  color: var(--light-green);
+}
+
+
+
+
+
+
+
+
+/* 投稿フォーム */
+
+
+
+
+.tweets-container {
+  padding: 0 5px;
+}
+
+
+
+
+.tweets-container input[type="submit"] {
+  width: 85%;
+}
+
+
+
+
+
+
+
+
+/* 問診票 */
+
+
+
+
+.questionnaire-paper {
+  margin: 35px auto 25px;
+  padding: 25px 18px;
+  border-radius: 22px;
+}
+
+
+
+
+.questionnaire-header {
+  margin-bottom: 30px;
+}
+
+
+
+
+.questionnaire-header h3 {
+  margin-top: 25px;
+  font-size: 24px;
+}
+
+
+
+
+.questionnaire-info {
+  flex-direction: column;
+  gap: 5px;
+  font-size: 12px;
+}
+
+
+
+
+.tag-group {
+  padding: 17px 13px;
+  margin-bottom: 20px;
+}
+
+
+
+
+.tag-group legend {
+  font-size: 15px;
+}
+
+
+
+
+.question-option {
+  gap: 9px;
+  margin: 12px 0;
+}
+
+
+
+
+.questionnaire-submit input[type="submit"] {
+  width: 85%;
+}
+
+
+
+
+.questionnaire-footer {
+  flex-direction: column;
+  text-align: center;
+}
+
+
+
+
+
+
+
+
+/* 診断結果 */
+
+
+
+
+.prescription-result-page {
+  margin: 25px auto;
+  padding: 0 12px;
+}
+
+
+
+
+.result-message h2 {
+  font-size: 21px;
+}
+
+
+
+
+.result-movie {
+  padding: 25px 20px;
+  border-radius: 20px;
+}
+
+
+
+
+.result-movie > h2 {
+  font-size: 22px;
+}
+
+
+
+
+.prescription-actions {
+  flex-direction: column;
+  padding: 0 15px;
+}
+
+
+
+
+
+
+
+
+/* タグ管理 */
+
+
+
+
+.tag-management {
+  margin-top: 80px;
+  padding: 15px;
+}
+
+
+
+
+.tag-management-row {
+  grid-template-columns: 1fr;
+  gap: 5px;
+}
+
+
+
+
+.tag-actions {
+  justify-content: flex-end;
+}
+
+
+
+
+.site-footer {
+  padding: 25px 10px;
+}
+}
+
+
+
+
 
 
 
 
 /* =========================================
-  14. 動きを控えたい端末への配慮
-  ========================================= */
+ 14. 動きを控えたい端末への配慮
+ ========================================= */
+
+
 
 
 @media (prefers-reduced-motion: reduce) {
- .cinema-site *,
- .cinema-site *::before,
- .cinema-site *::after {
-   transition-duration: 0.01ms !important;
-   animation-duration: 0.01ms !important;
- }
+.cinema-site *,
+.cinema-site *::before,
+.cinema-site *::after {
+  transition-duration: 0.01ms !important;
+  animation-duration: 0.01ms !important;
 }
+}
+
+
+
+
 
 
 
 
 /* ページ下部のフッターを非表示にする */
 .site-footer {
- display: none !important;
+display: none !important;
 }
+
+
+
+
 
 
 
 
 /* =========================================
-  会員登録・ログイン画面
-  ========================================= */
+ 会員登録・ログイン画面
+ ========================================= */
+
+
 
 
 .auth-page {
- width: 100%;
- min-height: 75vh;
- padding: 90px 20px 60px;
+width: 100%;
+min-height: 75vh;
+padding: 90px 20px 60px;
 
 
- display: flex;
- justify-content: center;
- align-items: flex-start;
 
 
- font-family: 'Zen Maru Gothic', sans-serif;
- font-size: 15px;
- color: var(--text);
+display: flex;
+justify-content: center;
+align-items: flex-start;
+
+
+
+
+font-family: 'Zen Maru Gothic', sans-serif;
+font-size: 15px;
+color: var(--text);
 }
+
+
 
 
 /* フォームカード */
 
 
+
+
 .auth-card {
- width: 100%;
- max-width: 460px;
- padding: 40px 45px;
+width: 100%;
+max-width: 460px;
+padding: 40px 45px;
 
 
- border-radius: 28px;
- background: var(--light-beige);
 
 
- box-shadow: 0 6px 24px rgba(82, 120, 111, 0.08);
+border-radius: 28px;
+background: var(--light-beige);
 
 
- text-align: center;
+
+
+box-shadow: 0 6px 24px rgba(82, 120, 111, 0.08);
+
+
+
+
+text-align: center;
 }
+
+
 
 
 /* タイトル */
 
 
+
+
 .auth-card h2 {
- margin-bottom: 30px;
+margin-bottom: 30px;
 
 
- color: var(--deep-green);
- font-family: 'Comfortaa', 'Zen Maru Gothic', sans-serif;
- font-size: 25px;
- font-weight: 700;
+
+
+color: var(--deep-green);
+font-family: 'Comfortaa', 'Zen Maru Gothic', sans-serif;
+font-size: 25px;
+font-weight: 700;
 }
+
+
 
 
 /* 入力項目 */
 
 
+
+
 .auth-card .field {
- margin-bottom: 22px;
- text-align: left;
+margin-bottom: 22px;
+text-align: left;
 }
+
+
 
 
 .auth-card .field label {
- display: block;
- margin-bottom: 8px;
+display: block;
+margin-bottom: 8px;
 
 
- color: var(--deep-green);
- font-size: 15px;
- font-weight: 700;
+
+
+color: var(--deep-green);
+font-size: 15px;
+font-weight: 700;
 }
+
+
 
 
 /* パスワードの補足 */
 
 
+
+
 .auth-card .field em {
- display: block;
- margin-bottom: 8px;
+display: block;
+margin-bottom: 8px;
 
 
- color: var(--muted);
- font-size: 12px;
+
+
+color: var(--muted);
+font-size: 12px;
 }
+
+
 
 
 /* 入力欄 */
 
 
+
+
 .auth-card input[type="email"],
 .auth-card input[type="password"],
 .auth-card input[type="text"] {
- display: block;
- width: 100%;
- height: 48px;
- padding: 10px 15px;
+display: block;
+width: 100%;
+height: 48px;
+padding: 10px 15px;
 
 
- border: 1px solid var(--beige);
- border-radius: 14px;
 
 
- background: var(--white);
- color: var(--text);
+border: 1px solid var(--beige);
+border-radius: 14px;
 
 
- font-family: 'Zen Maru Gothic', sans-serif;
- font-size: 15px;
 
 
- outline: none;
- transition: 0.2s;
+background: var(--white);
+color: var(--text);
+
+
+
+
+font-family: 'Zen Maru Gothic', sans-serif;
+font-size: 15px;
+
+
+
+
+outline: none;
+transition: 0.2s;
 }
+
+
 
 
 .auth-card input:focus {
- border-color: var(--blue);
- box-shadow: 0 0 0 3px var(--light-green);
+border-color: var(--blue);
+box-shadow: 0 0 0 3px var(--light-green);
 }
+
+
 
 
 /* 登録・ログインボタン */
 
 
+
+
 .auth-card .actions {
- margin-top: 30px;
+margin-top: 30px;
 }
+
+
 
 
 .auth-card input[type="submit"] {
- width: 100%;
- min-height: 50px;
- padding: 12px 20px;
+width: 100%;
+min-height: 50px;
+padding: 12px 20px;
 
 
- border: none;
- border-radius: 30px;
 
 
- background: var(--green);
- color: var(--white);
+border: none;
+border-radius: 30px;
 
 
- font-family: 'Zen Maru Gothic', sans-serif;
- font-size: 16px;
- font-weight: 700;
 
 
- cursor: pointer;
- transition: 0.2s;
+background: var(--green);
+color: var(--white);
+
+
+
+
+font-family: 'Zen Maru Gothic', sans-serif;
+font-size: 16px;
+font-weight: 700;
+
+
+
+
+cursor: pointer;
+transition: 0.2s;
 }
+
+
 
 
 .auth-card input[type="submit"]:hover {
- background: var(--deep-green);
- transform: translateY(-2px);
+background: var(--deep-green);
+transform: translateY(-2px);
 }
+
+
 
 
 /* ログイン・パスワード再設定リンク */
 
 
+
+
 .auth-links {
- margin-top: 25px;
- text-align: center;
+margin-top: 25px;
+text-align: center;
 }
+
+
 
 
 .auth-links a {
- display: inline-block;
- margin: 5px 8px;
+display: inline-block;
+margin: 5px 8px;
 
 
- color: var(--deep-blue);
- font-size: 14px;
 
 
- border-bottom: 1px solid var(--blue);
- transition: 0.2s;
+color: var(--deep-blue);
+font-size: 14px;
+
+
+
+
+border-bottom: 1px solid var(--blue);
+transition: 0.2s;
 }
+
+
 
 
 .auth-links a:hover {
- color: var(--deep-green);
+color: var(--deep-green);
 }
+
+
 
 
 /* エラーメッセージ */
 
 
+
+
 .auth-card #error_explanation {
- margin-bottom: 25px;
- padding: 15px;
+margin-bottom: 25px;
+padding: 15px;
 
 
- border-radius: 15px;
- background: #f5e9e5;
 
 
- color: #965f5f;
- text-align: left;
+border-radius: 15px;
+background: #f5e9e5;
+
+
+
+
+color: #965f5f;
+text-align: left;
 }
+
+
 
 
 .auth-card #error_explanation h2 {
- font-size: 16px;
+font-size: 16px;
 }
+
+
 
 
 /* スマートフォン */
 
 
+
+
 @media screen and (max-width: 767px) {
- .auth-page {
-   min-height: 70vh;
-   padding: 75px 18px 40px;
- }
-
-
- .auth-card {
-   padding: 30px 22px;
-   border-radius: 23px;
- }
-
-
- .auth-card h2 {
-   font-size: 23px;
- }
+.auth-page {
+  min-height: 70vh;
+  padding: 75px 18px 40px;
 }
+
+
+
+
+.auth-card {
+  padding: 30px 22px;
+  border-radius: 23px;
+}
+
+
+
+
+.auth-card h2 {
+  font-size: 23px;
+}
+}
+
+
 
 
 /* =========================================
-  診断結果：処方箋を中央、ボタンをその下に配置
-  ========================================= */
+ 診断結果：処方箋を中央、ボタンをその下に配置
+ ========================================= */
+
+
 
 
 .prescription-result-page {
- width: 100%;
- max-width: 900px;
- margin: 0 auto;
- padding: 100px 20px 60px;
+width: 100%;
+max-width: 900px;
+margin: 0 auto;
+padding: 100px 20px 60px;
 
 
- display: flex;
- flex-direction: column;
- align-items: center;
+
+
+display: flex;
+flex-direction: column;
+align-items: center;
 }
+
+
 
 
 /* 診断結果のタイトル */
 .result-message {
- width: 100%;
- text-align: center;
- margin-bottom: 25px;
+width: 100%;
+text-align: center;
+margin-bottom: 25px;
 }
+
+
 
 
 /* 処方箋カード */
 .result-movie {
- width: 100%;
- max-width: 500px;
- margin: 0 auto;
- padding: 35px;
+width: 100%;
+max-width: 500px;
+margin: 0 auto;
+padding: 35px;
 
 
- border-radius: 28px;
- background: var(--light-beige);
- box-shadow: 0 5px 20px rgba(82, 120, 111, 0.07);
+
+
+border-radius: 28px;
+background: var(--light-beige);
+box-shadow: 0 5px 20px rgba(82, 120, 111, 0.07);
 }
+
+
 
 
 /* ボタンを処方箋の下に配置 */
 .prescription-actions {
- display: flex;
- flex-direction: row;
- flex-wrap: wrap;
- justify-content: center;
- align-items: center;
- gap: 12px;
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+justify-content: center;
+align-items: center;
+gap: 12px;
 
 
- width: 100%;
- margin: 30px auto 0;
+
+
+width: 100%;
+margin: 30px auto 0;
 }
+
+
 
 
 /* ボタンのサイズ */
 .prescription-actions a {
- display: inline-flex;
- align-items: center;
- justify-content: center;
+display: inline-flex;
+align-items: center;
+justify-content: center;
 
 
- width: auto;
- min-height: 48px;
- padding: 12px 24px;
 
 
- border: none;
- border-radius: 30px;
+width: auto;
+min-height: 48px;
+padding: 12px 24px;
 
 
- background: var(--green);
- color: white;
 
 
- font-size: 15px;
- text-align: center;
- white-space: normal;
+border: none;
+border-radius: 30px;
+
+
+
+
+background: var(--green);
+color: white;
+
+
+
+
+font-size: 15px;
+text-align: center;
+white-space: normal;
 }
+
+
 
 
 /* スマートフォン */
 @media screen and (max-width: 767px) {
- .prescription-result-page {
-   padding: 85px 15px 40px;
- }
-
-
- .result-movie {
-   padding: 25px 20px;
- }
-
-
- .prescription-actions {
-   flex-direction: column;
- }
-
-
- .prescription-actions a {
-   width: 85%;
- }
+.prescription-result-page {
+  padding: 85px 15px 40px;
 }
+
+
+
+
+.result-movie {
+  padding: 25px 20px;
+}
+
+
+
+
+.prescription-actions {
+  flex-direction: column;
+}
+
+
+
+
+.prescription-actions a {
+  width: 85%;
+}
+}
+
+
+
+
 
 
 
 
 /* =========================================
-  投稿フォーム：画面中央に配置
-  ========================================= */
+ 投稿フォーム：画面中央に配置
+ ========================================= */
+
+
 
 
 /* 2カラムレイアウトを解除 */
 .site-wrap.form-page {
- display: block;
- width: 100%;
- max-width: 100%;
- min-height: 100vh;
- padding: 0 20px;
+display: block;
+width: 100%;
+max-width: 100%;
+min-height: 100vh;
+padding: 0 20px;
 }
+
+
 
 
 /* 投稿フォーム全体 */
 .site-wrap.form-page > .info-section {
- display: block;
- width: 100%;
- max-width: 850px;
+display: block;
+width: 100%;
+max-width: 850px;
 
 
- margin: 0 auto;
- padding: 130px 30px 60px;
 
 
- text-align: center;
+margin: 0 auto;
+padding: 130px 30px 60px;
+
+
+
+
+text-align: center;
 }
+
+
 
 
 /* タイトル */
 .site-wrap.form-page .info-section h2 {
- text-align: center;
- font-size: 28px;
- color: var(--deep-green);
+text-align: center;
+font-size: 28px;
+color: var(--deep-green);
 }
+
+
 
 
 .site-wrap.form-page .section-caption {
- text-align: center;
- margin-bottom: 45px;
+text-align: center;
+margin-bottom: 45px;
 }
+
+
 
 
 /* 入力フォーム */
 .site-wrap.form-page .tweets-container {
- width: 100%;
- max-width: 660px;
- margin: 0 auto;
+width: 100%;
+max-width: 660px;
+margin: 0 auto;
 
 
- text-align: left;
+
+
+text-align: left;
 }
+
+
 
 
 /* 入力項目 */
 .site-wrap.form-page .tweets-container .field {
- width: 100%;
- margin-bottom: 25px;
+width: 100%;
+margin-bottom: 25px;
 }
+
+
 
 
 .site-wrap.form-page .tweets-container input[type="text"],
 .site-wrap.form-page .tweets-container textarea {
- display: block;
- width: 100%;
+display: block;
+width: 100%;
 }
+
+
 
 
 /* タグ選択 */
 .site-wrap.form-page .tag-category {
- width: 100%;
- margin: 25px 0;
- padding: 22px;
+width: 100%;
+margin: 25px 0;
+padding: 22px;
 
 
- border-radius: 20px;
- background: var(--light-beige);
+
+
+border-radius: 20px;
+background: var(--light-beige);
 }
+
+
 
 
 /* 送信ボタン */
 .site-wrap.form-page .tweets-container input[type="submit"] {
- display: block;
- width: 65%;
- margin: 35px auto 20px;
+display: block;
+width: 65%;
+margin: 35px auto 20px;
 }
+
+
 
 
 /* スマートフォン */
 @media screen and (max-width: 767px) {
- .site-wrap.form-page {
-   padding: 0 10px;
- }
-
-
- .site-wrap.form-page > .info-section {
-   padding: 90px 15px 40px;
- }
-
-
- .site-wrap.form-page .tweets-container input[type="submit"] {
-   width: 85%;
- }
+.site-wrap.form-page {
+  padding: 0 10px;
 }
 
 
+
+
+.site-wrap.form-page > .info-section {
+  padding: 90px 15px 40px;
+}
+
+
+
+
+.site-wrap.form-page .tweets-container input[type="submit"] {
+  width: 85%;
+}
+}
+
+
+
+
 /* =========================================
-  投稿フォーム：画面中央に配置
-  ========================================= */
+ 投稿フォーム：画面中央に配置
+ ========================================= */
+
+
 
 
 /* 2カラムレイアウトを解除 */
 .site-wrap.form-page {
- display: block;
- width: 100%;
- max-width: 100%;
- min-height: 100vh;
- padding: 0 20px;
+display: block;
+width: 100%;
+max-width: 100%;
+min-height: 100vh;
+padding: 0 20px;
 }
+
+
 
 
 /* 投稿フォーム全体 */
 .site-wrap.form-page > .info-section {
- display: block;
- width: 100%;
- max-width: 850px;
- margin: 0 auto;
- padding: 110px 30px 60px;
- text-align: center;
+display: block;
+width: 100%;
+max-width: 850px;
+margin: 0 auto;
+padding: 110px 30px 60px;
+text-align: center;
 }
+
+
 
 
 /* タイトル */
 .site-wrap.form-page .info-section h2 {
- margin: 0 0 10px;
- text-align: center;
- font-size: 28px;
- color: var(--deep-green);
+margin: 0 0 10px;
+text-align: center;
+font-size: 28px;
+color: var(--deep-green);
 }
+
+
 
 
 .site-wrap.form-page .section-caption {
- margin: 0 0 40px;
- text-align: center;
+margin: 0 0 40px;
+text-align: center;
 }
+
+
 
 
 /* 入力フォーム */
 .site-wrap.form-page .tweets-container {
- width: 100%;
- max-width: 660px;
- margin: 0 auto;
- text-align: left;
+width: 100%;
+max-width: 660px;
+margin: 0 auto;
+text-align: left;
 }
+
+
 
 
 /* 入力項目 */
 .site-wrap.form-page .tweets-container .field {
- width: 100%;
- margin: 0 0 25px;
+width: 100%;
+margin: 0 0 25px;
 }
+
+
 
 
 .site-wrap.form-page .tweets-container input[type="text"],
 .site-wrap.form-page .tweets-container textarea {
- display: block;
- width: 100%;
+display: block;
+width: 100%;
 }
+
+
 
 
 /* タグ選択カード */
 .site-wrap.form-page .tag-category {
- width: 100%;
- margin: 20px 0;
- padding: 22px 28px 28px;
+width: 100%;
+margin: 20px 0;
+padding: 22px 28px 28px;
 
 
- border-radius: 24px;
- background: var(--light-beige);
+
+
+border-radius: 24px;
+background: var(--light-beige);
 }
+
+
 
 
 /* タグ選択の質問文 */
 .site-wrap.form-page .tag-category h3 {
- margin: 0 0 20px;
- padding: 15px 20px;
+margin: 0 0 20px;
+padding: 15px 20px;
 
 
- border-radius: 18px;
- background: #E6F0ED;
 
 
- color: var(--deep-green);
- font-size: 18px;
- font-weight: 700;
- line-height: 1.6;
+border-radius: 18px;
+background: #E6F0ED;
+
+
+
+
+color: var(--deep-green);
+font-size: 18px;
+font-weight: 700;
+line-height: 1.6;
 }
+
+
 
 
 /* チェックボックス一覧 */
 .site-wrap.form-page .tag-options {
- display: flex;
- flex-wrap: wrap;
- align-items: center;
- gap: 15px 22px;
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+gap: 15px 22px;
 
 
- width: 100%;
- margin: 0;
- padding: 0;
+
+
+width: 100%;
+margin: 0;
+padding: 0;
 }
+
+
 
 
 /* 各タグ */
 .site-wrap.form-page .tag-option {
- display: inline-flex;
- align-items: center;
- gap: 8px;
- margin: 0;
+display: inline-flex;
+align-items: center;
+gap: 8px;
+margin: 0;
 }
+
+
 
 
 /* 送信ボタン */
 .site-wrap.form-page .tweets-container input[type="submit"] {
- display: block;
- width: 65%;
- margin: 35px auto 20px;
+display: block;
+width: 65%;
+margin: 35px auto 20px;
 }
+
+
 
 
 /* スマートフォン */
 @media screen and (max-width: 767px) {
- .site-wrap.form-page {
-   padding: 0 10px;
- }
+.site-wrap.form-page {
+  padding: 0 10px;
+}
 
 
- .site-wrap.form-page > .info-section {
-   padding: 85px 15px 40px;
- }
 
 
- .site-wrap.form-page .tweets-container {
-   width: 100%;
- }
+.site-wrap.form-page > .info-section {
+  padding: 85px 15px 40px;
+}
 
 
- .site-wrap.form-page .tag-category {
-   padding: 18px;
- }
 
 
- .site-wrap.form-page .tag-category h3 {
-   padding: 12px 14px;
-   font-size: 16px;
- }
+.site-wrap.form-page .tweets-container {
+  width: 100%;
+}
 
 
- .site-wrap.form-page .tag-options {
-   gap: 12px;
- }
 
 
- .site-wrap.form-page .tweets-container input[type="submit"] {
-   width: 85%;
- }
+.site-wrap.form-page .tag-category {
+  padding: 18px;
+}
+
+
+
+
+.site-wrap.form-page .tag-category h3 {
+  padding: 12px 14px;
+  font-size: 16px;
+}
+
+
+
+
+.site-wrap.form-page .tag-options {
+  gap: 12px;
+}
+
+
+
+
+.site-wrap.form-page .tweets-container input[type="submit"] {
+  width: 85%;
+}
+}
+
+
+/* =================================
+   処方箋詳細ページ
+================================= */
+
+.prescription-detail {
+  background: #fffefa;
+  min-height: 100vh;
+  padding: 65px 20px 90px;
+  color: #59645e;
+  font-family: inherit;
+}
+
+/* 処方箋の紙 */
+
+.prescription-paper {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 55px 75px;
+  background: #ffffff;
+  border: 1px solid #eeeae2;
+  border-radius: 22px;
+  box-shadow: 0 8px 30px rgba(100, 100, 80, 0.06);
+}
+
+/* ヘッダー */
+
+.prescription-detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.prescription-brand {
+  font-size: 30px;
+  font-weight: 500;
+  color: #63847b;
+  letter-spacing: -1px;
+}
+
+.prescription-subtitle {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #91a49b;
+}
+
+/* 区切り線 */
+
+.prescription-divider {
+  width: 100%;
+  height: 1px;
+  background: #e9eee9;
+  margin: 25px 0;
+}
+
+/* タイトル */
+
+.prescription-heading {
+  text-align: center;
+  padding: 20px 0 35px;
+}
+
+.prescription-en {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #91a99e;
+  margin-bottom: 12px;
+}
+
+.prescription-heading h2 {
+  font-size: 25px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  color: #53675e;
+  margin: 0 0 15px;
+}
+
+.prescription-date {
+  font-size: 12px;
+  color: #a6aaa4;
+  letter-spacing: 1px;
+}
+
+/* 作品情報 */
+
+.prescription-movie-info {
+  padding: 15px 5px 30px;
+}
+
+.prescription-label {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #91a99e;
+  margin-bottom: 15px;
+}
+
+.prescription-movie-name {
+  font-size: 26px;
+  font-weight: 600;
+  color: #53675e;
+  margin-bottom: 8px;
+}
+
+.prescription-movie-title {
+  font-size: 15px;
+  color: #89968f;
+  margin-bottom: 25px;
+}
+
+.prescription-about {
+  font-size: 14px;
+  line-height: 2.1;
+  color: #69766f;
+  white-space: pre-wrap;
+}
+
+/* タグ全体 */
+
+.prescription-tags {
+  padding: 15px 5px;
+}
+
+.prescription-tags-heading {
+  font-size: 19px;
+  font-weight: 600;
+  color: #53675e;
+  margin-bottom: 30px;
+}
+
+/* タグのカテゴリー */
+
+.prescription-tag-group {
+  margin-bottom: 27px;
+}
+
+.prescription-tag-group h4 {
+  font-size: 13px;
+  font-weight: 600;
+  color: #89968f;
+  margin-bottom: 13px;
+}
+
+/* タグを横並びにする */
+
+.prescription-tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* 個々のタグ */
+
+.prescription-tag {
+  display: inline-block;
+  padding: 9px 19px;
+  border-radius: 30px;
+  background: #f3f6f1;
+  color: #6e8879;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  border: 1px solid #e8eee7;
+  transition: all 0.2s ease;
+}
+
+.prescription-tag:hover {
+  background: #e9f0e9;
+  transform: translateY(-2px);
+}
+
+/* フッター */
+
+.prescription-footer {
+  text-align: center;
+  padding-top: 25px;
+  margin-top: 25px;
+  border-top: 1px dashed #e5e9e3;
+}
+
+.prescription-footer p {
+  font-size: 13px;
+  color: #84948a;
+  margin-bottom: 10px;
+}
+
+.prescription-footer span {
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: #a9b8ae;
+}
+
+/* ボタン */
+
+.prescription-actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.prescription-edit-btn,
+.prescription-back-btn {
+  display: inline-block;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-size: 13px;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.prescription-edit-btn {
+  background: #718e80;
+  color: white;
+}
+
+.prescription-edit-btn:hover {
+  background: #5e796b;
+  color: white;
+}
+
+.prescription-back-btn {
+  background: white;
+  border: 1px solid #dce5dd;
+  color: #718e80;
+}
+
+.prescription-back-btn:hover {
+  background: #f3f6f1;
+  color: #53675e;
+}
+
+/* スマホ対応 */
+
+@media screen and (max-width: 600px) {
+
+  .prescription-detail {
+    padding: 30px 12px 60px;
+  }
+
+  .prescription-paper {
+    padding: 35px 22px;
+  }
+
+  .prescription-brand {
+    font-size: 24px;
+  }
+
+  .prescription-heading h2 {
+    font-size: 21px;
+  }
+
+  .prescription-movie-name {
+    font-size: 22px;
+  }
+
+  .prescription-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .prescription-edit-btn,
+  .prescription-back-btn {
+    width: 80%;
+    text-align: center;
+  }
+
+}
+
+
+/* =====================================
+   処方箋 編集画面
+===================================== */
+
+.prescription-edit-page {
+  background: #fffefa;
+  min-height: 100vh;
+  padding: 60px 20px 90px;
+  color: #59645e;
+}
+
+/* メインカード */
+
+.prescription-edit-paper {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 55px 70px;
+  background: #fff;
+  border: 1px solid #eeeae2;
+  border-radius: 22px;
+  box-shadow: 0 8px 30px rgba(100, 100, 80, 0.06);
+}
+
+/* ヘッダー */
+
+.edit-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.edit-brand {
+  font-size: 30px;
+  font-weight: 500;
+  color: #63847b;
+  letter-spacing: -1px;
+}
+
+.edit-pharmacy {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #91a49b;
+}
+
+.edit-divider {
+  width: 100%;
+  height: 1px;
+  background: #e9eee9;
+  margin: 30px 0;
+}
+
+/* ページタイトル */
+
+.edit-heading {
+  text-align: center;
+  padding: 15px 0 35px;
+}
+
+.edit-en-title {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #91a99e;
+  margin-bottom: 12px;
+}
+
+.edit-heading h2 {
+  font-size: 25px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  color: #53675e;
+  margin-bottom: 12px;
+}
+
+.edit-heading p:last-child {
+  font-size: 13px;
+  color: #a0aaa2;
+}
+
+/* セクション */
+
+.edit-section {
+  margin-bottom: 30px;
+}
+
+.edit-section-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 19px;
+  font-weight: 600;
+  color: #53675e;
+  margin-bottom: 25px;
+}
+
+.edit-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #edf3ed;
+  color: #718e80;
+  font-size: 12px;
+}
+
+/* 入力欄 */
+
+.edit-field {
+  margin-bottom: 25px;
+}
+
+.edit-field label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #61766a;
+  margin-bottom: 8px;
+}
+
+.edit-field p {
+  font-size: 12px;
+  color: #a0aaa2;
+  margin-bottom: 10px;
+}
+
+.prescription-input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px 17px;
+  border: 1px solid #e3eae3;
+  border-radius: 12px;
+  background: #fffefa;
+  color: #59645e;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.prescription-input:focus {
+  border-color: #8ba999;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(139, 169, 153, 0.12);
+}
+
+.prescription-input::placeholder {
+  color: #c1c8c1;
+}
+
+.prescription-textarea {
+  min-height: 130px;
+  resize: vertical;
+  line-height: 1.8;
+}
+
+/* タグ選択の説明 */
+
+.edit-instruction {
+  font-size: 13px;
+  line-height: 1.9;
+  color: #89968f;
+  margin-bottom: 25px;
+}
+
+/* タグカテゴリーカード */
+
+.edit-tag-card {
+  padding: 25px 28px;
+  margin-bottom: 18px;
+  background: #fff;
+  border: 1px solid #e9eee8;
+  border-radius: 17px;
+  transition: 0.2s;
+}
+
+.edit-tag-card h4 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #617b6d;
+  margin-bottom: 7px;
+}
+
+.edit-tag-description {
+  font-size: 12px;
+  color: #a0aaa2;
+  margin-bottom: 20px;
+}
+
+/* タグの選択肢 */
+
+.edit-tag-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 11px;
+}
+
+/* チェックボックスをタグ風に */
+
+.edit-tag-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 16px;
+  border: 1px solid #e5ebe4;
+  border-radius: 30px;
+  background: #f9faf7;
+  color: #718078;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.2s;
+  margin: 0;
+}
+
+.edit-tag-option input {
+  accent-color: #789888;
+  cursor: pointer;
+}
+
+/* 選択中のタグ */
+
+.edit-tag-option:has(input:checked) {
+  background: #edf4ed;
+  border-color: #a8c1ad;
+  color: #577763;
+  font-weight: 600;
+}
+
+.edit-tag-option:hover {
+  background: #f0f5ef;
+  border-color: #b8cabb;
+}
+
+/* 保存ボタン */
+
+.edit-submit-area {
+  text-align: center;
+  padding-top: 30px;
+  margin-top: 35px;
+  border-top: 1px dashed #e5e9e3;
+}
+
+.prescription-submit-btn {
+  display: inline-block;
+  padding: 15px 55px;
+  border: none;
+  border-radius: 30px;
+  background: #718e80;
+  color: white;
+  font-size: 14px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.prescription-submit-btn:hover {
+  background: #5e796b;
+  transform: translateY(-2px);
+}
+
+.edit-submit-area p {
+  font-size: 11px;
+  color: #a6b0a7;
+  margin-top: 15px;
+}
+
+/* 戻るボタン */
+
+.edit-back-area {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.edit-back-btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border: 1px solid #dce5dd;
+  border-radius: 30px;
+  color: #718e80;
+  background: white;
+  font-size: 13px;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.edit-back-btn:hover {
+  background: #f3f6f1;
+  color: #53675e;
+}
+
+/* スマホ対応 */
+
+@media screen and (max-width: 600px) {
+
+  .prescription-edit-page {
+    padding: 30px 12px 60px;
+  }
+
+  .prescription-edit-paper {
+    padding: 35px 22px;
+  }
+
+  .edit-brand {
+    font-size: 24px;
+  }
+
+  .edit-pharmacy {
+    font-size: 8px;
+  }
+
+  .edit-heading h2 {
+    font-size: 21px;
+  }
+
+  .edit-tag-card {
+    padding: 22px 17px;
+  }
+
+  .edit-tag-options {
+    gap: 8px;
+  }
+
+  .edit-tag-option {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+
+  .prescription-submit-btn {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+}
+
+
+/* =====================================
+   Gallery / 処方箋展示室
+===================================== */
+
+.gallery-page {
+  min-height: 100vh;
+  padding: 55px 20px 100px;
+  background: #fffefa;
+  color: #59645e;
+}
+
+/* タイトル */
+
+.gallery-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.gallery-en-title {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #91a99e;
+  margin-bottom: 12px;
+}
+
+.gallery-heading h2 {
+  font-size: 36px;
+  font-weight: 500;
+  color: #63847b;
+  margin-bottom: 8px;
+}
+
+.gallery-caption {
+  font-size: 15px;
+  color: #789589;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.gallery-description {
+  font-size: 13px;
+  color: #9ba69e;
+}
+
+/* 映画一覧 */
+
+.gallery-container {
+  max-width: 850px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* 映画カード */
+
+.gallery-card {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 32px 38px;
+  background: #ffffff;
+  border: 1px solid #eeeae2;
+  border-radius: 20px;
+  box-shadow: 0 6px 22px rgba(100, 100, 80, 0.045);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.gallery-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 28px rgba(100, 100, 80, 0.08);
+}
+
+/* カード上部 */
+
+.gallery-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.gallery-card-label {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #91a99e;
+}
+
+.gallery-card-date {
+  font-size: 11px;
+  color: #aab3aa;
+}
+
+.gallery-divider {
+  width: 100%;
+  height: 1px;
+  background: #e9eee9;
+  margin: 20px 0;
+}
+
+/* 作品情報 */
+
+.gallery-movie-info {
+  padding: 5px 3px 12px;
+}
+
+.gallery-movie-name {
+  font-size: 23px;
+  font-weight: 600;
+  color: #53675e;
+  margin-bottom: 10px;
+}
+
+.gallery-movie-title {
+  font-size: 15px;
+  color: #82988a;
+  margin-bottom: 16px;
+  line-height: 1.8;
+}
+
+.gallery-movie-about {
+  font-size: 14px;
+  color: #707c74;
+  line-height: 2;
+  white-space: pre-wrap;
+}
+
+/* タグ */
+
+.gallery-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.gallery-tag {
+  display: inline-block;
+  padding: 7px 14px;
+  border-radius: 30px;
+  background: #f1f5ef;
+  border: 1px solid #e7eee5;
+  color: #718878;
+  font-size: 11px;
+}
+
+/* ボタン共通 */
+
+.gallery-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.gallery-detail-btn,
+.gallery-edit-btn,
+.gallery-delete-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-width: 105px;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-family: inherit;
+  font-size: 12px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* 詳細 */
+
+.gallery-detail-btn {
+  background: #718e80;
+  color: #ffffff;
+  border: 1px solid #718e80;
+}
+
+.gallery-detail-btn:hover {
+  background: #5e796b;
+  color: #ffffff;
+}
+
+/* 編集 */
+
+.gallery-edit-btn {
+  background: #ffffff;
+  color: #718e80;
+  border: 1px solid #b8cabb;
+}
+
+.gallery-edit-btn:hover {
+  background: #f1f6f0;
+  color: #53675e;
+}
+
+/* 削除 */
+
+.gallery-delete-form {
+  display: inline-block;
+  margin: 0;
+}
+
+.gallery-delete-btn {
+  background: #ffffff;
+  color: #a18d88;
+  border: 1px solid #e8deda;
+}
+
+.gallery-delete-btn:hover {
+  background: #faf3f1;
+  color: #98766e;
+}
+
+/* スマホ対応 */
+
+@media screen and (max-width: 600px) {
+
+  .gallery-page {
+    padding: 35px 13px 70px;
+  }
+
+  .gallery-heading {
+    margin-bottom: 35px;
+  }
+
+  .gallery-heading h2 {
+    font-size: 30px;
+  }
+
+  .gallery-container {
+    gap: 20px;
+  }
+
+  .gallery-card {
+    padding: 25px 20px;
+  }
+
+  .gallery-movie-name {
+    font-size: 20px;
+  }
+
+  .gallery-actions {
+    justify-content: center;
+  }
+
+  .gallery-detail-btn,
+  .gallery-edit-btn,
+  .gallery-delete-btn {
+    min-width: 90px;
+    padding: 10px 14px;
+    font-size: 11px;
+  }
+
 }

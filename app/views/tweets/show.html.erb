@@ -1,29 +1,74 @@
-<h1></h1>
-<div class="tweet">
-  <p><%= @tweet.name %></p>
-  <p><%= @tweet.title %></p>
-  <p><%= @tweet.about %></p>
-  <p><%= @tweet.created_at %></p>
-<h3>作品のタグ</h3>
+<div class="prescription-detail">
 
-<% categories = {
-  "mood" => "今の気分",
-  "experience" => "鑑賞体験",
-  "story" => "物語",
-  "atmosphere" => "作品の雰囲気",
-  "feeling" => "鑑賞後の感情"
-} %>
+  <div class="prescription-paper">
 
-<% categories.each do |category, label| %>
-  <div class="tag-group">
-    <h4><%= label %></h4>
-    <% @tweet.tags.where(category: category).each do |tag| %>
-     <span class="movie-tag"><%= tag.name %></span>
-    <% end %>  
+    <!-- 作品情報 -->
+    <div class="prescription-movie-info">
+
+      <h3 class="prescription-movie-name">
+        <%= @tweet.name %>
+      </h3>
+
+      <p class="prescription-movie-title">
+        <%= @tweet.title %>
+      </p>
+
+      <div class="prescription-about">
+        <%= @tweet.about %>
+      </div>
+
+    </div>
+
+    <div class="prescription-divider"></div>
+
+    <!-- タグ -->
+    <div class="prescription-tags">
+
+      <h3 class="prescription-tags-heading">
+        作品のタグ
+      </h3>
+
+      <% categories = {
+        "mood" => "今の気分",
+        "experience" => "鑑賞体験",
+        "story" => "物語",
+        "atmosphere" => "作品の雰囲気",
+        "feeling" => "鑑賞後の感情"
+      } %>
+
+      <% categories.each do |category, label| %>
+
+        <% tags = @tweet.tags.where(category: category) %>
+
+        <% if tags.present? %>
+          <div class="prescription-tag-group">
+
+            <h4><%= label %></h4>
+
+            <div class="prescription-tag-list">
+              <% tags.each do |tag| %>
+                <span class="prescription-tag">
+                  <%= tag.name %>
+                </span>
+              <% end %>
+            </div>
+
+          </div>
+        <% end %>
+
+      <% end %>
+
+    </div>
+
   </div>
 
-<% end %>
-  <%= link_to "編集する", edit_tweet_path(@tweet) %>
-</div>
+  <!-- ボタン -->
+  <div class="prescription-actions">
+    <%= link_to "編集する", edit_tweet_path(@tweet),
+        class: "prescription-edit-btn" %>
 
-<%= link_to "処方箋展示室にいく", tweets_path %>
+    <%= link_to "処方箋展示室に戻る", tweets_path,
+        class: "prescription-back-btn" %>
+  </div>
+
+</div>
